@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Aurélie Clerckx, thérapeute familiale et conjugale",
+  "url": "https://aurelieclerckx-maquette.vercel.app/",
+  "telephone": "+32498720672",
+  "email": "aurelieclerckx.therapeute@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rue Ernest Cosse 2",
+    "postalCode": "1490",
+    "addressLocality": "Court-Saint-Étienne",
+    "addressCountry": "BE"
+  },
+  "areaServed": ["Court-Saint-Étienne", "Ottignies", "Wavre", "Rixensart", "Genval", "Lasne", "Waterloo"],
+  "priceRange": "65 € à 80 €",
+  "sameAs": ["https://www.instagram.com/aurelieclerckx.therapeute/", "https://www.facebook.com/aurelieclerckx.therapeute/"],
+  "description": { "fr": "Thérapeute familiale et conjugale à Court-Saint-Étienne et en Brabant wallon : thérapie individuelle, de couple et familiale, au cabinet, à domicile ou en visio." }
+}

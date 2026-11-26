@@ -1,0 +1,400 @@
+{
+  "dossier": "/home/claude/aurelieclerckx-maquette/recu",
+  "date": "2026-11-26T09:46:49.423Z",
+  "detection": "mesures sharp seulement",
+  "planches": [
+    "planche.jpg"
+  ],
+  "legende_planche": "cadre jaune : sujet ; croix rouge : cadrage ; fond rose : à vérifier",
+  "doublons": [],
+  "images": [
+    {
+      "fichier": "aurelie-clerckx-therapeute-familiale.jpg",
+      "nom": "aurelie-clerckx-therapeute-familiale",
+      "drapeau": "autre",
+      "largeur": 1420,
+      "hauteur": 1646,
+      "ratio": "0.86",
+      "ratio_valeur": 0.863,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 2171989,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.4,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        50
+      ],
+      "cadrage_css": "50% 50%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.96
+        }
+      ],
+      "qualite": {
+        "nettete": 13.5,
+        "bruit": 0.82,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "15105b15158ea4b9",
+      "drapeaux": [
+        "autre"
+      ]
+    },
+    {
+      "fichier": "couple-femmes-se-met.webp",
+      "nom": "couple-femmes-se-met",
+      "drapeau": "produit",
+      "largeur": 1024,
+      "hauteur": 1024,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "webp",
+      "poids": 253638,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 100,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        55,
+        52
+      ],
+      "cadrage_css": "55% 52%",
+      "zones_calmes": [
+        {
+          "cote": "droite",
+          "score": 0.14,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "bas",
+          "score": 0.1,
+          "ton": "sombre",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "gauche",
+          "score": 0.07,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "haut",
+          "score": 0.02,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        }
+      ],
+      "qualite": {
+        "nettete": 15.2,
+        "bruit": 1.55,
+        "compression": 1,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "6d69486a02200806",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "couple-n-arrive-plus.jpg",
+      "nom": "couple-n-arrive-plus",
+      "drapeau": "produit",
+      "largeur": 1024,
+      "hauteur": 1024,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 706927,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 3.1,
+        "l": 96.9,
+        "h": 96.9,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        45,
+        48
+      ],
+      "cadrage_css": "45% 48%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.89
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.88
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 31.7,
+        "bruit": 1.06,
+        "compression": 1.18,
+        "faible": true,
+        "raisons": [
+          "1024 px de large"
+        ]
+      },
+      "lisible": null,
+      "empreinte": "ccda3b1b3931343b",
+      "drapeaux": [
+        "produit",
+        "petite"
+      ]
+    },
+    {
+      "fichier": "aurelie-clerckx-portrait.jpg",
+      "nom": "aurelie-clerckx-portrait",
+      "drapeau": null,
+      "largeur": 1814,
+      "hauteur": 2065,
+      "ratio": "0.88",
+      "ratio_valeur": 0.878,
+      "orientation": "portrait",
+      "format": "jpeg",
+      "poids": 2942086,
+      "transparence": false,
+      "sujet": {
+        "x": 0,
+        "y": 0,
+        "l": 96.6,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        50,
+        52
+      ],
+      "cadrage_css": "50% 52%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 1
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.91
+        },
+        {
+          "cote": "haut",
+          "score": 0,
+          "ton": "moyen",
+          "recouvre_sujet": 0.97
+        },
+        {
+          "cote": "bas",
+          "score": 0,
+          "ton": "sombre",
+          "recouvre_sujet": 0.97
+        }
+      ],
+      "qualite": {
+        "nettete": 22.7,
+        "bruit": 0.75,
+        "compression": 1.01,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "ba899a3236160674",
+      "drapeaux": []
+    },
+    {
+      "fichier": "logo-cocon.png",
+      "nom": "logo-cocon",
+      "drapeau": null,
+      "largeur": 1442,
+      "hauteur": 625,
+      "ratio": "21:9",
+      "ratio_valeur": 2.307,
+      "orientation": "paysage",
+      "format": "png",
+      "poids": 19621,
+      "transparence": true,
+      "sujet": {
+        "x": 65.6,
+        "y": 0,
+        "l": 34.4,
+        "h": 100,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        82,
+        58
+      ],
+      "cadrage_css": "82% 58%",
+      "zones_calmes": [
+        {
+          "cote": "gauche",
+          "score": 0.84,
+          "ton": "clair",
+          "recouvre_sujet": 0
+        },
+        {
+          "cote": "bas",
+          "score": 0.5,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "haut",
+          "score": 0.43,
+          "ton": "clair",
+          "recouvre_sujet": 0.34
+        },
+        {
+          "cote": "droite",
+          "score": 0,
+          "ton": "clair",
+          "recouvre_sujet": 0.86
+        }
+      ],
+      "qualite": {
+        "nettete": 23.6,
+        "bruit": 0.02,
+        "compression": 1,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "0901090210030909",
+      "drapeaux": [
+        "calme gauche"
+      ]
+    },
+    {
+      "fichier": "logo-complet.jpg",
+      "nom": "logo-complet",
+      "drapeau": null,
+      "largeur": 2121,
+      "hauteur": 2121,
+      "ratio": "1:1",
+      "ratio_valeur": 1,
+      "orientation": "carre",
+      "format": "jpeg",
+      "poids": 312126,
+      "transparence": false,
+      "sujet": {
+        "x": 6.3,
+        "y": 34.4,
+        "l": 84.4,
+        "h": 34.4,
+        "source": "contrastes"
+      },
+      "visages": 0,
+      "cadrage": [
+        46,
+        52
+      ],
+      "cadrage_css": "46% 52%",
+      "zones_calmes": [
+        {
+          "cote": "haut",
+          "score": 0.96,
+          "ton": "clair",
+          "recouvre_sujet": 0.01
+        },
+        {
+          "cote": "bas",
+          "score": 0.92,
+          "ton": "clair",
+          "recouvre_sujet": 0.09
+        },
+        {
+          "cote": "droite",
+          "score": 0.64,
+          "ton": "clair",
+          "recouvre_sujet": 0.26
+        },
+        {
+          "cote": "gauche",
+          "score": 0.59,
+          "ton": "clair",
+          "recouvre_sujet": 0.29
+        }
+      ],
+      "qualite": {
+        "nettete": 18.6,
+        "bruit": 0.08,
+        "compression": 0.81,
+        "faible": false,
+        "raisons": []
+      },
+      "lisible": null,
+      "empreinte": "2000734b6d4d9029",
+      "drapeaux": [
+        "calme haut/bas"
+      ]
+    }
+  ]
+}

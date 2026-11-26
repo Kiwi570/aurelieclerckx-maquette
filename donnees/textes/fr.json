@@ -1,0 +1,296 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "actionEntete": "Prendre rendez-vous",
+    "actionCourte": "Rendez-vous",
+    "nouvelOnglet": "s’ouvre dans un nouvel onglet",
+    "appeler": "Appeler",
+    "whatsapp": "WhatsApp",
+    "ecrire": "Écrire un e-mail",
+    "sommaire": "Le site",
+    "contact": "Contact",
+    "suivre": "Suivre Aurélie",
+    "retourHaut": "Retour en haut",
+    "legal": "Mentions légales · Politique de confidentialité : à compléter",
+    "maquette": "Maquette de présentation : les réservations et formulaires sont simulés.",
+    "copyright": "© 2026 Aurélie Clerckx",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Thérapeute familiale et conjugale",
+    "accueilLogo": "Aurélie Clerckx, retour à l’accueil",
+    "metier": "Thérapeute familiale et conjugale",
+    "lieu": "Court-Saint-Étienne · Brabant wallon"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "Aurélie Clerckx, thérapeute familiale et conjugale à Court-Saint-Étienne",
+      "description": "Thérapie individuelle, de couple et familiale à Court-Saint-Étienne et en Brabant wallon : au cabinet, à domicile ou en visio. Séance individuelle 65 €, couple ou famille 80 €.",
+      "nav": "Accueil",
+      "partageAlt": "Aurélie Clerckx, thérapeute familiale et conjugale, dans le cocon de son logo",
+      "accroche": "Retrouver sa place, ensemble."
+    },
+    "accompagnements": {
+      "titre": "Accompagnements : thérapie individuelle, de couple et familiale | Aurélie Clerckx",
+      "description": "Pour qui, comment et à quel prix : thérapie individuelle (45 min, 65 €), de couple et familiale (60 min, 80 €) en Brabant wallon.",
+      "nav": "Accompagnements",
+      "partageAlt": "Les trois accompagnements d’Aurélie Clerckx : seul, à deux ou en famille",
+      "accroche": "Seul, à deux ou en famille"
+    },
+    "infos-pratiques": {
+      "titre": "Infos pratiques et tarifs | Aurélie Clerckx, thérapeute familiale et conjugale",
+      "description": "Tarifs, durée et rythme des séances, déplacements à domicile, annulation et questions fréquentes.",
+      "nav": "Infos et tarifs",
+      "partageAlt": "Tarifs des séances d’Aurélie Clerckx : 65 € et 80 €",
+      "accroche": "Infos pratiques et tarifs"
+    },
+    "contact": {
+      "titre": "Rendez-vous et contact | Aurélie Clerckx, thérapeute à Court-Saint-Étienne",
+      "description": "Réserver en ligne au cabinet ou à domicile, appeler, écrire sur WhatsApp ou par e-mail. Centre Paren’tissage, Court-Saint-Étienne.",
+      "nav": "Contact",
+      "partageAlt": "Prendre rendez-vous avec Aurélie Clerckx",
+      "accroche": "Prendre rendez-vous"
+    },
+    "404": {
+      "titre": "Page introuvable | Aurélie Clerckx",
+      "description": "Cette page n’existe pas ou plus.",
+      "nav": "Page introuvable",
+      "partageAlt": "Page introuvable",
+      "accroche": "Page introuvable"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "surtitre": "Thérapeute familiale et conjugale · Court-Saint-Étienne",
+      "titre1": "Retrouver",
+      "titreMot": "sa place,",
+      "titre2": "ensemble.",
+      "texte": "Apaiser les relations, alléger le quotidien et créer un cocon où chacun a sa place. J’accompagne couples, familles et personnes seules, au cabinet, chez vous en Brabant wallon ou en visio.",
+      "action": "Prendre rendez-vous",
+      "secondaire": "Les accompagnements",
+      "info": "Individuel 65 € · couple ou famille 80 €",
+      "alt": "Aurélie Clerckx, thérapeute familiale et conjugale, souriante sous un arbre"
+    },
+    "phrases": {
+      "titre": "Vous vous",
+      "titreMot": "reconnaissez ?",
+      "p1": "« J’ai l’impression de tout porter. »",
+      "p2": "« On se dispute tout le temps. »",
+      "p3": "« J’ai l’impression qu’on ne se comprend plus. »",
+      "p4": "« Je ne sais plus quelle est ma place. »",
+      "texte": "Si l’une de ces phrases vous parle, prenons le temps de comprendre ce qui se joue dans vos relations."
+    },
+    "offre": {
+      "surtitre": "Accompagnements",
+      "titre": "Seul, à deux ou",
+      "titreMot": "en famille.",
+      "texte": "Chaque accompagnement est personnalisé et avance à votre rythme, au cabinet, à domicile ou en visio.",
+      "plus": "En savoir plus",
+      "reserver": "Réserver",
+      "ateliers": "Ateliers collectifs et groupes de parole : en préparation."
+    },
+    "demarche": {
+      "surtitre": "Comment ça se passe",
+      "titre": "Un espace pour",
+      "titreMot": "déposer, comprendre, avancer.",
+      "texte": "Un espace d’écoute, de bienveillance et de confidentialité, sans jugement. On avance à votre rythme : comprendre ce qui se joue, donner du sens aux difficultés, trouver des pistes concrètes.",
+      "e1t": "Faire connaissance",
+      "e1": "La première rencontre sert à faire le point sur ce qui vous amène et sur vos attentes.",
+      "e2t": "Comprendre ce qui se joue",
+      "e2": "Ensemble, on met des mots sur les difficultés et on leur donne du sens.",
+      "e3t": "Essayer des pistes concrètes",
+      "e3": "Des outils ou des exercices peuvent être proposés, en séance ou entre deux rendez-vous. Ce sont des pistes, jamais des obligations.",
+      "e4t": "Faire le point régulièrement",
+      "e4": "Une thérapie brève, sans nombre de séances fixé : on décide ensemble de poursuivre, d’adapter ou d’espacer.",
+      "rythme": "En général, un rendez-vous toutes les deux semaines au début.",
+      "alt": "Deux mains enveloppées dans un pull de laine tiennent une tasse chaude"
+    },
+    "aurelie": {
+      "surtitre": "Qui suis-je",
+      "titre": "Infirmière sociale de formation,",
+      "titreMot": "thérapeute familiale et conjugale.",
+      "texte1": "Après plusieurs années dans le secteur social, j’accompagne les couples, les familles et les personnes seules qui traversent des difficultés relationnelles, familiales ou une période de questionnement.",
+      "texte2": "J’accorde une attention particulière aux parents dépassés par le quotidien. Quand c’est utile, j’intègre des outils d’organisation familiale pour alléger la charge mentale.",
+      "formationsTitre": "Formations",
+      "f1": "Infirmière sociale",
+      "f2": "Master en sciences de la famille et de la sexualité",
+      "f3": "Formation en sexologie clinique",
+      "f4": "Formation en home organising",
+      "valeurs": "Écoute · bienveillance · confidentialité · sans jugement",
+      "alt": "Un coin de cuisine familiale rangé : étagères ouvertes, bocaux, paniers tressés et un dessin d’enfant au mur"
+    },
+    "tarifs": {
+      "surtitre": "Tarifs",
+      "titre": "Des tarifs",
+      "titreMot": "clairs.",
+      "p1": "65 €",
+      "p1t": "la séance individuelle de 45 minutes",
+      "p2": "80 €",
+      "p2t": "la séance de couple ou de famille, d’une heure",
+      "domicile": "À domicile : sans supplément en journée en semaine, 15 € de plus après 19 h ou le week-end.",
+      "cycle": "Un cycle de 4 séances à tarif préférentiel est possible : demandez-en les modalités.",
+      "mutuelle": "Les consultations ne sont actuellement pas remboursées par les mutuelles.",
+      "lien": "Toutes les infos pratiques"
+    },
+    "lieux": {
+      "surtitre": "Où se rencontrer",
+      "titre": "Là où c’est le plus",
+      "titreMot": "simple pour vous.",
+      "cabinetT": "Au cabinet",
+      "cabinet": "Centre Paren’tissage, rue Ernest Cosse 2, 1490 Court-Saint-Étienne.",
+      "domicileT": "À domicile",
+      "domicile": "Dans l’est du Brabant wallon : Rixensart, Genval, Lasne, Waterloo, Wavre, Ottignies, Court-Saint-Étienne et les communes voisines.",
+      "visioT": "En visio",
+      "visio": "En dehors des créneaux habituels, sur un rendez-vous convenu par e-mail, message ou téléphone.",
+      "reserver": "Réserver en ligne",
+      "acces": "Voir l’accès",
+      "carte": "Schéma des communes desservies à domicile, autour du cabinet de Court-Saint-Étienne",
+      "carteLegende": "Schéma indicatif",
+      "cabinetRepere": "Cabinet"
+    },
+    "appel": {
+      "titre": "Faire le",
+      "titreMot": "premier pas.",
+      "texte": "Réservez en ligne, au cabinet ou à domicile. Vous hésitez sur la formule ? Appelez, écrivez sur WhatsApp ou par e-mail : on en parle simplement.",
+      "reserver": "Réserver en ligne",
+      "alt": "Une porte entrouverte sur un couloir baigné de lumière douce"
+    }
+  },
+  "accompagnements": {
+    "ouverture": {
+      "surtitre": "Accompagnements",
+      "titre": "Trois accompagnements,",
+      "titreMot": "à votre rythme.",
+      "texte": "Chaque accompagnement est personnalisé. L’objectif : comprendre ce qui se joue, donner du sens et trouver des pistes concrètes.",
+      "info": "45 min · 65 € en individuel · 60 min · 80 € en couple ou en famille",
+      "alt": "Un fauteuil, une chaise et un petit tabouret réunis autour d’un tapis rond dans une pièce lumineuse",
+      "sommaire": "Aller à un accompagnement"
+    },
+    "pourQui": "Pour qui ?",
+    "duree": "Durée",
+    "tarif": "Tarif",
+    "reserver": "Réserver cette séance",
+    "question": "Poser une question",
+    "citation": "« L’objectif n’est pas de chercher un responsable, mais de retrouver sa place. »",
+    "ateliers": {
+      "titre": "Ateliers collectifs et",
+      "titreMot": "groupes de parole.",
+      "etat": "En préparation",
+      "texte": "Les ateliers collectifs et les groupes de parole sont en préparation. Pour être tenu au courant, écrivez simplement à Aurélie.",
+      "action": "Être tenu au courant",
+      "alt": "Des chaises vides disposées en cercle dans une salle claire aux grandes fenêtres"
+    },
+    "hesiter": {
+      "titre": "Pas sûr de la",
+      "titreMot": "formule ?",
+      "texte": "Appelez, écrivez sur WhatsApp ou par e-mail : on en parle simplement avant de réserver."
+    }
+  },
+  "infos": {
+    "ouverture": {
+      "surtitre": "Infos pratiques et tarifs",
+      "titre": "Ce qu’il faut savoir",
+      "titreMot": "avant de venir.",
+      "texte": "Tarifs, rythme des séances, déplacements et annulation : tout est ici.",
+      "p1t": "séance individuelle, 45 min",
+      "p2t": "couple ou famille, 60 min",
+      "alt": "Une tasse de tisane et un carnet de lin fermé sur une table en chêne, près d’une fenêtre"
+    },
+    "tableau": {
+      "titre": "Les",
+      "titreMot": "tarifs.",
+      "legende": "Tarifs des séances",
+      "colFormule": "Formule",
+      "colDuree": "Durée",
+      "colTarif": "Tarif",
+      "individuel": "Thérapie individuelle",
+      "couple": "Thérapie de couple",
+      "famille": "Thérapie familiale",
+      "domicileJour": "À domicile, en journée en semaine",
+      "domicileSoir": "À domicile, après 19 h ou le week-end",
+      "sansSupplement": "sans supplément",
+      "supplement": "+ 15 €",
+      "cycle": "Cycle de 4 séances",
+      "cycleTarif": "tarif préférentiel, sur demande",
+      "tiret": "selon la formule",
+      "mutuelle": "Les consultations ne sont actuellement pas remboursées par les mutuelles."
+    },
+    "rythme": {
+      "titre": "À quel",
+      "titreMot": "rythme ?",
+      "texte": "Une thérapie brève, sans nombre de séances fixé. En général, un rendez-vous toutes les deux semaines au début ; on fait régulièrement le point pour poursuivre, adapter ou espacer.",
+      "legende": "Exemple illustratif : chaque nœud est une séance.",
+      "debut": "Toutes les deux semaines au début",
+      "point": "On fait le point",
+      "suite": "Puis on adapte ou on espace",
+      "schema": "Schéma : des séances rapprochées au début, un point régulier, puis des séances plus espacées"
+    },
+    "questions": {
+      "titre": "Vos",
+      "titreMot": "questions.",
+      "alt": "Un panier tressé contenant un plaid de laine plié, au pied d’un fauteuil"
+    },
+    "lieux": {
+      "titre": "Au cabinet, chez vous",
+      "titreMot": "ou en visio.",
+      "lien": "Adresse et accès"
+    }
+  },
+  "contact": {
+    "ouverture": {
+      "surtitre": "Rendez-vous et contact",
+      "titre": "Prendre",
+      "titreMot": "rendez-vous.",
+      "texte": "Trois façons simples de me joindre. La réservation en ligne vaut pour le cabinet comme pour le domicile.",
+      "enLigneT": "En ligne",
+      "enLigne": "Choisissez votre créneau dans l’agenda, au cabinet ou à domicile.",
+      "telT": "Téléphone ou WhatsApp",
+      "emailT": "E-mail",
+      "alt": "Une porte d’entrée en bois peint entrouverte, une plante et un banc, dans la lumière d’automne"
+    },
+    "question": {
+      "titre": "Une question",
+      "titreMot": "avant de réserver ?",
+      "texte": "Laissez un message : Aurélie vous répond pour vous aider à choisir la formule et le lieu.",
+      "nom": "Prénom et nom",
+      "email": "E-mail",
+      "tel": "Téléphone (facultatif)",
+      "formule": "Formule envisagée",
+      "fIndividuel": "Thérapie individuelle",
+      "fCouple": "Thérapie de couple",
+      "fFamille": "Thérapie familiale",
+      "fAteliers": "Ateliers et groupes de parole",
+      "fSaisPas": "Je ne sais pas encore",
+      "lieu": "Lieu souhaité",
+      "lCabinet": "Au cabinet",
+      "lDomicile": "À domicile",
+      "lVisio": "En visio",
+      "lSaisPas": "Pas de préférence",
+      "message": "Votre message",
+      "donnees": "Vos données servent uniquement à vous répondre et ne sont jamais transmises. Politique de confidentialité : à compléter.",
+      "envoyer": "Envoyer le message"
+    },
+    "acces": {
+      "titre": "Le",
+      "titreMot": "cabinet.",
+      "texte": "Les consultations au cabinet ont lieu au centre Paren’tissage, à Court-Saint-Étienne.",
+      "carte": "Ouvrir dans Google Maps",
+      "horairesT": "Horaires",
+      "horaires": "Les créneaux disponibles sont visibles dans l’agenda en ligne. Selon les possibilités, un rendez-vous en soirée ou le week-end peut être proposé.",
+      "domicileT": "À domicile",
+      "domicile": "Aurélie se déplace dans l’est du Brabant wallon, avec le même lien de réservation.",
+      "annulationT": "Annulation",
+      "annulation": "Prévenez au moins 24 heures à l’avance : un rendez-vous non annulé dans ce délai pourra être dû. En cas d’imprévu de dernière minute, la séance peut passer en visio si c’est possible."
+    }
+  },
+  "introuvable": {
+    "titre": "Ce fil-là s’est",
+    "titreMot": "emmêlé.",
+    "texte": "La page que vous cherchez n’existe pas ou plus. Reprenons depuis le début.",
+    "retour": "Revenir à l’accueil",
+    "alt": "Une pelote de laine argile emmêlée sur un parquet clair, un fil qui s’échappe"
+  }
+}

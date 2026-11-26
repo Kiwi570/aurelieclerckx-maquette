@@ -1,0 +1,270 @@
+[
+ {
+  "source": "recu/logo-cocon.png",
+  "nom": "logo-cocon",
+  "role": "logo",
+  "alt": "Logo Cocon d'Aurélie Clerckx"
+ },
+ {
+  "source": "recu/aurelie-clerckx-portrait.jpg",
+  "nom": "portrait-aurelie",
+  "role": "portrait",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "alt": "Aurélie Clerckx, thérapeute familiale et conjugale, souriante sous un arbre",
+  "cadrage": [
+   50,
+   38
+  ],
+  "beaute": 4
+ },
+ {
+  "source": "recu/couple-n-arrive-plus.jpg",
+  "nom": "blog-ecouter",
+  "role": "vignette",
+  "ratio": "4:3",
+  "alt": "Un couple qui n'arrive plus à communiquer ni à s'écouter",
+  "beaute": 2
+ },
+ {
+  "source": "recu/couple-femmes-se-met.webp",
+  "nom": "blog-conflit",
+  "role": "vignette",
+  "ratio": "4:3",
+  "alt": "Un couple de femmes qui se met d'accord et s'apaise",
+  "beaute": 2
+ },
+ {
+  "source": "recu/grok/accueil-individuel.jpg",
+  "nom": "grok/individuel",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "page": "accueil",
+  "emplacement": "Accueil, carte « Thérapie individuelle » ; aussi page Accompagnements",
+  "priorite": "Indispensable",
+  "alt": "Un fauteuil près d'une grande fenêtre, un plaid de laine plié sur l'accoudoir et une tasse fumante",
+  "gabarit": "section-fond",
+  "consigne_scene": "A single soft upholstered armchair in warm linen fabric beside a tall window with sheer white curtains, a folded undyed wool throw on the armrest, a steaming matte ceramic mug of tea on a small pale oak side table, a green trailing plant on the windowsill, nobody in the room, peaceful and inviting.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/accueil-couple.jpg",
+  "nom": "grok/couple",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "page": "accueil",
+  "emplacement": "Accueil, carte « Thérapie de couple » ; aussi page Accompagnements",
+  "priorite": "Indispensable",
+  "alt": "Deux tasses côte à côte sur une table en chêne clair, deux chaises légèrement tournées l'une vers l'autre",
+  "gabarit": "section-fond",
+  "consigne_scene": "Two matte ceramic mugs of tea standing side by side on a pale oak kitchen table, two simple wooden chairs pulled out and turned slightly toward each other, a linen napkin, soft morning window light, nobody in the scene, a feeling of reconciliation and quiet conversation.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/accueil-famille.jpg",
+  "nom": "grok/famille",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "page": "accueil",
+  "emplacement": "Accueil, carte « Thérapie familiale » ; aussi page Accompagnements",
+  "priorite": "Indispensable",
+  "alt": "Une entrée de maison bien rangée : des manteaux de trois tailles aux patères et des chaussures alignées",
+  "gabarit": "section-fond",
+  "consigne_scene": "A tidy family entryway: a pale oak bench under a row of wooden wall hooks with coats of three different sizes (a long adult wool coat, a medium denim jacket and a tiny yellow raincoat), pairs of shoes of three sizes neatly lined up under the bench, two woven baskets, a sage green painted wall, soft daylight, nobody in the scene, every object has its place.",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/accueil-demarche.jpg",
+  "nom": "grok/demarche",
+  "role": "section-fond",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "page": "accueil",
+  "emplacement": "Accueil, section « Comment ça se passe », grande image à gauche",
+  "priorite": "Indispensable",
+  "alt": "Deux mains enveloppées dans un pull de laine tiennent une tasse chaude",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Close-up of two relaxed hands holding a warm matte ceramic mug, the wrists wrapped in the long sleeves of a chunky undyed wool sweater, resting on a raw linen tablecloth, soft window light from the left, shallow depth of field, the face is completely out of frame, exactly two hands with five fingers each.",
+  "beaute": 4,
+  "mobile": false
+ },
+ {
+  "source": "recu/grok/accueil-aurelie.jpg",
+  "nom": "grok/maison-rangee",
+  "role": "section-fond",
+  "ratio": "16:10",
+  "largeurs": [
+   640,
+   1200,
+   1600
+  ],
+  "page": "accueil",
+  "emplacement": "Accueil, section « Aurélie » (attention aux parents, organisation familiale)",
+  "priorite": "Indispensable",
+  "zone_texte": "gauche",
+  "alt": "Un coin de cuisine familiale rangé : étagères ouvertes, bocaux, paniers tressés et un dessin d'enfant au mur",
+  "gabarit": "section-fond",
+  "consigne_scene": "A bright, calm family kitchen corner, neatly organised open pale oak shelves with glass jars and woven baskets, a colourful abstract crayon drawing taped to a sage green wall (only shapes, no letters), a pale oak table with a bowl of apples, a small wooden toy left on the table, morning light, nobody in the scene, lived-in but serene.",
+  "beaute": 4,
+  "mobile": false
+ },
+ {
+  "source": "recu/grok/accueil-appel.jpg",
+  "nom": "grok/porte-ouverte",
+  "role": "section-fond",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "page": "accueil",
+  "emplacement": "Accueil, appel final « Faire le premier pas »",
+  "priorite": "Conseillée",
+  "alt": "Une porte entrouverte sur un couloir baigné de lumière douce",
+  "gabarit": "lieu",
+  "beaute": 4,
+  "mobile": false
+ },
+ {
+  "source": "recu/grok/accompagnements-ouverture.jpg",
+  "source_mobile": "recu/grok/accompagnements-ouverture-mobile.jpg",
+  "nom": "grok/accompagnements-ouverture",
+  "role": "ouverture",
+  "ratio": "21:9",
+  "mobile": "4:5",
+  "largeurs": [
+   800,
+   1280,
+   1920
+  ],
+  "page": "accompagnements",
+  "emplacement": "Page Accompagnements, bandeau d'ouverture sous le grand titre (version ordinateur en paysage, version téléphone en portrait)",
+  "priorite": "Indispensable",
+  "alt": "Un fauteuil, une chaise et une petite chaise d'enfant réunis autour d'un tapis rond dans une pièce lumineuse",
+  "gabarit": "section-fond",
+  "consigne_scene": "A bright, calm living room seen from a low angle: three seats of different sizes gathered in a loose circle around a round woven jute rug (a soft linen armchair, a simple wooden dining chair and a tiny low wooden stool), a low pale oak table in the middle with a ceramic teapot, tall window with sheer curtains, sage green wall, nobody in the room, each seat has its own place.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/accompagnements-ateliers.jpg",
+  "nom": "grok/ateliers",
+  "role": "section-fond",
+  "ratio": "16:10",
+  "largeurs": [
+   640,
+   1200,
+   1600
+  ],
+  "page": "accompagnements",
+  "emplacement": "Page Accompagnements, section « Ateliers collectifs et groupes de parole »",
+  "priorite": "Conseillée",
+  "alt": "Des chaises vides disposées en cercle dans une salle claire aux grandes fenêtres",
+  "gabarit": "section-fond",
+  "consigne_scene": "A circle of eight simple empty wooden chairs arranged in a bright community room with large windows and a pale wooden floor, a few cushions in linen and sage tones on the chairs, a jug of water and glasses on a small table, soft daylight, nobody in the room, welcoming and peaceful.",
+  "beaute": 4,
+  "mobile": false
+ },
+ {
+  "source": "recu/grok/infos-ouverture.jpg",
+  "nom": "grok/infos-ouverture",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "mobile": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "page": "infos-pratiques",
+  "emplacement": "Page Infos pratiques et tarifs, image d'ouverture à côté des prix",
+  "priorite": "Indispensable",
+  "alt": "Une tasse de tisane et un carnet de lin fermé sur une table en chêne, près d'une fenêtre",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A cup of herbal tea in a matte ceramic cup and a closed notebook with a plain raw linen cover (no writing) on a pale oak table by a window, a sprig of dried eucalyptus, soft raking morning light, generous empty space, calm and orderly.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/infos-questions.jpg",
+  "nom": "grok/plaid-panier",
+  "role": "section-fond",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   800,
+   1200
+  ],
+  "page": "infos-pratiques",
+  "emplacement": "Page Infos pratiques, section « Vos questions »",
+  "priorite": "Facultative",
+  "alt": "Un panier tressé contenant un plaid de laine plié, au pied d'un fauteuil",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A woven seagrass basket with a neatly folded undyed wool blanket on a pale wooden floor at the foot of a linen armchair, soft window light, minimal, nobody in the scene.",
+  "beaute": 4,
+  "mobile": false
+ },
+ {
+  "source": "recu/grok/contact-ouverture.jpg",
+  "source_mobile": "recu/grok/contact-ouverture-mobile.jpg",
+  "nom": "grok/contact-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "mobile": "9:16",
+  "largeurs": [
+   800,
+   1280,
+   1920
+  ],
+  "page": "contact",
+  "emplacement": "Page Rendez-vous et contact, photo plein cadre derrière la carte des trois façons de prendre rendez-vous (version ordinateur en paysage, version téléphone en portrait)",
+  "priorite": "Indispensable",
+  "zone_texte": "gauche",
+  "alt": "Une porte d'entrée en bois peint entrouverte, une plante et un banc, dans la lumière d'automne",
+  "gabarit": "lieu",
+  "consigne_scene": "The welcoming front door of a simple brick village house, a painted sage green wooden door left slightly ajar, a potted olive tree and a small wooden bench beside it, a few fallen autumn leaves on the doorstep, soft late-autumn light, no house number, no sign, no letters, nobody in the scene. Keep the left half of the frame calm (plain brick wall) for a text card.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "4:5",
+  "largeurs": [
+   640,
+   1280,
+   1600
+  ],
+  "page": "404",
+  "emplacement": "Page 404, image en tête de page",
+  "priorite": "Conseillée",
+  "zone_texte": "gauche",
+  "alt": "Une pelote de laine argile emmêlée sur un parquet clair, un fil qui s'échappe",
+  "gabarit": "scene-metier",
+  "consigne_scene": "A loosely tangled ball of soft terracotta wool yarn lying on a pale oak floor, one loose strand of yarn running in a long gentle curve out of the right side of the frame, soft window light, lots of calm empty space on the left, playful and gentle.",
+  "beaute": 4
+ }
+]

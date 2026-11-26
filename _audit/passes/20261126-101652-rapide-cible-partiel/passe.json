@@ -1,0 +1,16 @@
+{
+ "id": "20261126-101652-rapide-cible-partiel",
+ "date": "2026-11-26T10:17:27.667Z",
+ "niveau": "rapide",
+ "pages": "/,/accompagnements,/contact,/infos-pratiques",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "1",
+ "echecs": 1,
+ "aRegarder": 6,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

@@ -1,0 +1,309 @@
+{
+  "date": "2026-11-26T10:21:37.070Z",
+  "plan": "/home/claude/aurelieclerckx-maquette/plan-images.json",
+  "attendus": 14,
+  "recus": 14,
+  "planches": [
+    "planche.jpg"
+  ],
+  "inconnus": [],
+  "manquants": [],
+  "a_regenerer": [
+    {
+      "fichier": "accompagnements-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A bright, calm living room seen from a low angle: three seats of different sizes gathered in a loose circle around a round woven jute rug (a soft linen armchair, a simple wooden dining chair and a tiny low wooden stool), a low pale oak table in the middle with a ceramic teapot, tall window with sheer curtains, sage green wall, nobody in the room, each seat has its own place. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, calm, warm and tender mood, palette of warm linen white, pale sage green, deep forest green and a small touch of terracotta clay, soft diffuse morning daylight from a tall window on the left, tactile raw linen, pale oak, soft undyed wool and matte ceramic, set in a bright family home in a green countryside village on a quiet late-autumn morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "contact-ouverture.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "The welcoming front door of a simple brick village house, a painted sage green wooden door left slightly ajar, a potted olive tree and a small wooden bench beside it, a few fallen autumn leaves on the doorstep, soft late-autumn light, no house number, no sign, no letters, nobody in the scene. Keep the left half of the frame calm (plain brick wall) for a text card. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, calm, warm and tender mood, palette of warm linen white, pale sage green, deep forest green and a small touch of terracotta clay, soft diffuse morning daylight from a tall window on the left, tactile raw linen, pale oak, soft undyed wool and matte ceramic, set in a bright family home in a green countryside village on a quiet late-autumn morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "contact-ouverture-mobile.jpg",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "consigne_corrigee": "The welcoming front door of a simple brick village house, a painted sage green wooden door left slightly ajar, a potted olive tree and a small wooden bench beside it, a few fallen autumn leaves on the doorstep, soft late-autumn light, no house number, no sign, no letters, nobody in the scene. Keep the left half of the frame calm (plain brick wall) for a text card. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, calm, warm and tender mood, palette of warm linen white, pale sage green, deep forest green and a small touch of terracotta clay, soft diffuse morning daylight from a tall window on the left, tactile raw linen, pale oak, soft undyed wool and matte ceramic, set in a bright family home in a green countryside village on a quiet late-autumn morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "fichier": "page-404.jpg",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "consigne_corrigee": "A loosely tangled ball of soft terracotta wool yarn lying on a pale oak floor, one loose strand of yarn running in a long gentle curve out of the right side of the frame, soft window light, lots of calm empty space on the left, playful and gentle. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, calm, warm and tender mood, palette of warm linen white, pale sage green, deep forest green and a small touch of terracotta clay, soft diffuse morning daylight from a tall window on the left, tactile raw linen, pale oak, soft undyed wool and matte ceramic, set in a bright family home in a green countryside village on a quiet late-autumn morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ],
+  "images": [
+    {
+      "nom": "grok/individuel",
+      "attendu": "accueil-individuel.jpg",
+      "fichier": "accueil-individuel.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/couple",
+      "attendu": "accueil-couple.jpg",
+      "fichier": "accueil-couple.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/famille",
+      "attendu": "accueil-famille.jpg",
+      "fichier": "accueil-famille.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/demarche",
+      "attendu": "accueil-demarche.jpg",
+      "fichier": "accueil-demarche.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/maison-rangee",
+      "attendu": "accueil-aurelie.jpg",
+      "fichier": "accueil-aurelie.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/porte-ouverte",
+      "attendu": "accueil-appel.jpg",
+      "fichier": "accueil-appel.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/accompagnements-ouverture",
+      "attendu": "accompagnements-ouverture.jpg",
+      "fichier": "accompagnements-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A bright, calm living room seen from a low angle: three seats of different sizes gathered in a loose circle around a round woven jute rug (a soft linen armchair, a simple wooden dining chair and a tiny low wooden stool), a low pale oak table in the middle with a ceramic teapot, tall window with sheer curtains, sage green wall, nobody in the room, each seat has its own place. Panoramic composition, aspect ratio 21:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, calm, warm and tender mood, palette of warm linen white, pale sage green, deep forest green and a small touch of terracotta clay, soft diffuse morning daylight from a tall window on the left, tactile raw linen, pale oak, soft undyed wool and matte ceramic, set in a bright family home in a green countryside village on a quiet late-autumn morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/accompagnements-ouverture",
+      "mobile": true,
+      "attendu": "accompagnements-ouverture-mobile.jpg",
+      "fichier": "accompagnements-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/ateliers",
+      "attendu": "accompagnements-ateliers.jpg",
+      "fichier": "accompagnements-ateliers.jpg",
+      "priorite": "Conseillée",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1728,
+      "hauteur": 1152,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/infos-ouverture",
+      "attendu": "infos-ouverture.jpg",
+      "fichier": "infos-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/plaid-panier",
+      "attendu": "infos-questions.jpg",
+      "fichier": "infos-questions.jpg",
+      "priorite": "Facultative",
+      "problemes": [],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1152,
+      "hauteur": 1728,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      }
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "attendu": "contact-ouverture.jpg",
+      "fichier": "contact-ouverture.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "The welcoming front door of a simple brick village house, a painted sage green wooden door left slightly ajar, a potted olive tree and a small wooden bench beside it, a few fallen autumn leaves on the doorstep, soft late-autumn light, no house number, no sign, no letters, nobody in the scene. Keep the left half of the frame calm (plain brick wall) for a text card. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, calm, warm and tender mood, palette of warm linen white, pale sage green, deep forest green and a small touch of terracotta clay, soft diffuse morning daylight from a tall window on the left, tactile raw linen, pale oak, soft undyed wool and matte ceramic, set in a bright family home in a green countryside village on a quiet late-autumn morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/contact-ouverture",
+      "mobile": true,
+      "attendu": "contact-ouverture-mobile.jpg",
+      "fichier": "contact-ouverture-mobile.jpg",
+      "priorite": "Indispensable",
+      "problemes": [
+        "ratio 0.56 au lieu de 784×1168"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1008,
+      "hauteur": 1792,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "The welcoming front door of a simple brick village house, a painted sage green wooden door left slightly ajar, a potted olive tree and a small wooden bench beside it, a few fallen autumn leaves on the doorstep, soft late-autumn light, no house number, no sign, no letters, nobody in the scene. Keep the left half of the frame calm (plain brick wall) for a text card. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Editorial health photography, calm minimal composition, calm, warm and tender mood, palette of warm linen white, pale sage green, deep forest green and a small touch of terracotta clay, soft diffuse morning daylight from a tall window on the left, tactile raw linen, pale oak, soft undyed wool and matte ceramic, set in a bright family home in a green countryside village on a quiet late-autumn morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in portrait format, 784×1168 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    },
+    {
+      "nom": "grok/page-404",
+      "attendu": "page-404.jpg",
+      "fichier": "page-404.jpg",
+      "priorite": "Conseillée",
+      "problemes": [
+        "ratio 1.78 au lieu de 1168×784"
+      ],
+      "indications": [
+        "mains : 0, doigts reconnus - (indicatif, à regarder)"
+      ],
+      "largeur": 1792,
+      "hauteur": 1008,
+      "boites": [],
+      "mains": {
+        "annoncees": true,
+        "vues": 0,
+        "doigts": []
+      },
+      "consigne_corrigee": "A loosely tangled ball of soft terracotta wool yarn lying on a pale oak floor, one loose strand of yarn running in a long gentle curve out of the right side of the frame, soft window light, lots of calm empty space on the left, playful and gentle. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Editorial health photography, calm minimal composition, calm, warm and tender mood, palette of warm linen white, pale sage green, deep forest green and a small touch of terracotta clay, soft diffuse morning daylight from a tall window on the left, tactile raw linen, pale oak, soft undyed wool and matte ceramic, set in a bright family home in a green countryside village on a quiet late-autumn morning, clean lines, generous negative space, subtle film grain, realistic, high detail. No patient, no medical procedure, no readable file or screen, no syringe, no blood, no anatomy chart, no stairs, no heights, no enclosed space, nothing frightening. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark. Generate in landscape format, 1168×784 pixels. only two hands, both belonging to one single person and clearly attached to the same forearms, no other hand anywhere in the frame"
+    }
+  ]
+}

@@ -1,0 +1,1146 @@
+{
+  "logo-cocon": {
+    "nom": "logo-cocon",
+    "source": "recu/logo-cocon.png",
+    "role": "logo",
+    "alt": "Logo Cocon d'Aurélie Clerckx",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "068b306993b0b00d",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-cocon-240.webp",
+      "logo-cocon-480.webp"
+    ],
+    "poids": {
+      "logo-cocon-240.webp": 4330,
+      "logo-cocon-480.webp": 9472
+    },
+    "media": "c.media({ nom: 'logo-cocon', alt: \"Logo Cocon d'Aurélie Clerckx\", sizes: '240px' })"
+  },
+  "portrait-aurelie": {
+    "nom": "portrait-aurelie",
+    "source": "recu/aurelie-clerckx-portrait.jpg",
+    "role": "portrait",
+    "alt": "Aurélie Clerckx, thérapeute familiale et conjugale, souriante sous un arbre",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "734959191280d56e",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 38%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 81,
+      "top": 0,
+      "width": 1652,
+      "height": 2065,
+      "source": [
+        1814,
+        2065
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "portrait-aurelie-480.webp",
+      "portrait-aurelie-800.webp",
+      "portrait-aurelie-1200.webp"
+    ],
+    "poids": {
+      "portrait-aurelie-480.webp": 34526,
+      "portrait-aurelie-800.webp": 72218,
+      "portrait-aurelie-1200.webp": 128244
+    },
+    "media": "c.media({ nom: 'portrait-aurelie', alt: \"Aurélie Clerckx, thérapeute familiale et conjugale, souriante sous un arbre\", cadrage: '50% 38%', sizes: '(max-width: 760px) 100vw, 40vw', ratio: '4 / 5' })"
+  },
+  "blog-ecouter": {
+    "nom": "blog-ecouter",
+    "source": "recu/couple-n-arrive-plus.jpg",
+    "role": "vignette",
+    "alt": "Un couple qui n'arrive plus à communiquer ni à s'écouter",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "d803d864d4a3ecda",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "45% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 108,
+      "width": 1024,
+      "height": 768,
+      "source": [
+        1024,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1024 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "blog-ecouter-640.webp",
+      "blog-ecouter-800.webp"
+    ],
+    "poids": {
+      "blog-ecouter-640.webp": 33464,
+      "blog-ecouter-800.webp": 48342
+    },
+    "media": "c.media({ nom: 'blog-ecouter', alt: \"Un couple qui n'arrive plus à communiquer ni à s'écouter\", cadrage: '45% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "blog-conflit": {
+    "nom": "blog-conflit",
+    "source": "recu/couple-femmes-se-met.webp",
+    "role": "vignette",
+    "alt": "Un couple de femmes qui se met d'accord et s'apaise",
+    "grok": false,
+    "mention": null,
+    "beaute": 2,
+    "empreinte": "8dcf0a0b41c763f8",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "55% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 148,
+      "width": 1024,
+      "height": 768,
+      "source": [
+        1024,
+        1024
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1024 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "blog-conflit-640.webp",
+      "blog-conflit-800.webp"
+    ],
+    "poids": {
+      "blog-conflit-640.webp": 30070,
+      "blog-conflit-800.webp": 40832
+    },
+    "media": "c.media({ nom: 'blog-conflit', alt: \"Un couple de femmes qui se met d'accord et s'apaise\", cadrage: '55% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "grok/individuel": {
+    "nom": "grok/individuel",
+    "source": "recu/grok/accueil-individuel.jpg",
+    "role": "carte-service",
+    "alt": "Un fauteuil près d'une grande fenêtre, un plaid de laine plié sur l'accoudoir et une tasse fumante",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e977748fba5854b3",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "54% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 86,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/individuel-480.webp",
+      "grok/individuel-800.webp",
+      "grok/individuel-1200.webp"
+    ],
+    "poids": {
+      "grok/individuel-480.webp": 29592,
+      "grok/individuel-800.webp": 79656,
+      "grok/individuel-1200.webp": 144064
+    },
+    "media": "c.media({ nom: 'grok/individuel', alt: \"Un fauteuil près d'une grande fenêtre, un plaid de laine plié sur l'accoudoir et une tasse fumante\", cadrage: '54% 50%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/couple": {
+    "nom": "grok/couple",
+    "source": "recu/grok/accueil-couple.jpg",
+    "role": "carte-service",
+    "alt": "Deux tasses côte à côte sur une table en chêne clair, deux chaises légèrement tournées l'une vers l'autre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "da78616aa8c029a0",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "51% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.08,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/couple-480.webp",
+      "grok/couple-800.webp",
+      "grok/couple-1200.webp"
+    ],
+    "poids": {
+      "grok/couple-480.webp": 35014,
+      "grok/couple-800.webp": 86806,
+      "grok/couple-1200.webp": 154830
+    },
+    "media": "c.media({ nom: 'grok/couple', alt: \"Deux tasses côte à côte sur une table en chêne clair, deux chaises légèrement tournées l'une vers l'autre\", cadrage: '51% 60%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/famille": {
+    "nom": "grok/famille",
+    "source": "recu/grok/accueil-famille.jpg",
+    "role": "carte-service",
+    "alt": "Une entrée de maison bien rangée : des manteaux de trois tailles aux patères et des chaussures alignées",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "356efba9d60008b5",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "41% 51%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/famille-480.webp",
+      "grok/famille-800.webp",
+      "grok/famille-1200.webp"
+    ],
+    "poids": {
+      "grok/famille-480.webp": 32122,
+      "grok/famille-800.webp": 83222,
+      "grok/famille-1200.webp": 154482
+    },
+    "media": "c.media({ nom: 'grok/famille', alt: \"Une entrée de maison bien rangée : des manteaux de trois tailles aux patères et des chaussures alignées\", cadrage: '41% 51%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "grok/demarche": {
+    "nom": "grok/demarche",
+    "source": "recu/grok/accueil-demarche.jpg",
+    "role": "section-fond",
+    "alt": "Deux mains enveloppées dans un pull de laine tiennent une tasse chaude",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a00869449e89b9c7",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "45% 52%",
+    "sujet": {
+      "x": 4.5,
+      "y": 0,
+      "l": 90.9,
+      "h": 96.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.19,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/demarche-480.webp",
+      "grok/demarche-800.webp",
+      "grok/demarche-1200.webp"
+    ],
+    "poids": {
+      "grok/demarche-480.webp": 24502,
+      "grok/demarche-800.webp": 60408,
+      "grok/demarche-1200.webp": 106618
+    },
+    "media": "c.media({ nom: 'grok/demarche', alt: \"Deux mains enveloppées dans un pull de laine tiennent une tasse chaude\", cadrage: '45% 52%', sizes: '100vw' })"
+  },
+  "grok/maison-rangee": {
+    "nom": "grok/maison-rangee",
+    "source": "recu/grok/accueil-aurelie.jpg",
+    "role": "section-fond",
+    "alt": "Un coin de cuisine familiale rangé : étagères ouvertes, bocaux, paniers tressés et un dessin d'enfant au mur",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "c0123587fe99cf7a",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 97.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 48,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/maison-rangee-640.webp",
+      "grok/maison-rangee-1200.webp",
+      "grok/maison-rangee-1600.webp"
+    ],
+    "poids": {
+      "grok/maison-rangee-640.webp": 21650,
+      "grok/maison-rangee-1200.webp": 63824,
+      "grok/maison-rangee-1600.webp": 97220
+    },
+    "media": "c.media({ nom: 'grok/maison-rangee', alt: \"Un coin de cuisine familiale rangé : étagères ouvertes, bocaux, paniers tressés et un dessin d'enfant au mur\", sizes: '100vw' })"
+  },
+  "grok/porte-ouverte": {
+    "nom": "grok/porte-ouverte",
+    "source": "recu/grok/accueil-appel.jpg",
+    "role": "section-fond",
+    "alt": "Une porte entrouverte sur un couloir baigné de lumière douce",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "a27c97d48cfe4035",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "35% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 185,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/porte-ouverte-480.webp",
+      "grok/porte-ouverte-800.webp",
+      "grok/porte-ouverte-1200.webp"
+    ],
+    "poids": {
+      "grok/porte-ouverte-480.webp": 21250,
+      "grok/porte-ouverte-800.webp": 48034,
+      "grok/porte-ouverte-1200.webp": 86282
+    },
+    "media": "c.media({ nom: 'grok/porte-ouverte', alt: \"Une porte entrouverte sur un couloir baigné de lumière douce\", cadrage: '35% 50%', sizes: '100vw' })"
+  },
+  "grok/accompagnements-ouverture": {
+    "nom": "grok/accompagnements-ouverture",
+    "source": "recu/grok/accompagnements-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Un fauteuil, une chaise et une petite chaise d'enfant réunis autour d'un tapis rond dans une pièce lumineuse",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4cdbfa9b349c02af",
+    "ratio": "21:9",
+    "largeurs": [
+      800,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "35% 46%"
+    },
+    "cadrage": "43% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 110,
+      "width": 1792,
+      "height": 768,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accompagnements-ouverture-800.webp",
+      "grok/accompagnements-ouverture-1280.webp",
+      "grok/accompagnements-ouverture-1920.webp",
+      "grok/accompagnements-ouverture-mobile-640.webp",
+      "grok/accompagnements-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accompagnements-ouverture-800.webp": 18646,
+      "grok/accompagnements-ouverture-1280.webp": 41612,
+      "grok/accompagnements-ouverture-1920.webp": 71152,
+      "grok/accompagnements-ouverture-mobile-640.webp": 63562,
+      "grok/accompagnements-ouverture-mobile-1080.webp": 147908
+    },
+    "media": "c.media({ nom: 'grok/accompagnements-ouverture', alt: \"Un fauteuil, une chaise et une petite chaise d'enfant réunis autour d'un tapis rond dans une pièce lumineuse\", cadrage: '43% 50%', cadrageMobile: '35% 46%', sizes: '100vw', priorite: true })"
+  },
+  "grok/ateliers": {
+    "nom": "grok/ateliers",
+    "source": "recu/grok/accompagnements-ateliers.jpg",
+    "role": "section-fond",
+    "alt": "Des chaises vides disposées en cercle dans une salle claire aux grandes fenêtres",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "eba7b2da2f051b6b",
+    "ratio": "16:10",
+    "largeurs": [
+      640,
+      1200,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "45% 62%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.9,
+      "h": 97
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1728,
+      "height": 1080,
+      "source": [
+        1728,
+        1152
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/ateliers-640.webp",
+      "grok/ateliers-1200.webp",
+      "grok/ateliers-1600.webp"
+    ],
+    "poids": {
+      "grok/ateliers-640.webp": 22070,
+      "grok/ateliers-1200.webp": 60656,
+      "grok/ateliers-1600.webp": 93828
+    },
+    "media": "c.media({ nom: 'grok/ateliers', alt: \"Des chaises vides disposées en cercle dans une salle claire aux grandes fenêtres\", cadrage: '45% 62%', sizes: '100vw' })"
+  },
+  "grok/infos-ouverture": {
+    "nom": "grok/infos-ouverture",
+    "source": "recu/grok/infos-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Une tasse de tisane et un carnet de lin fermé sur une table en chêne, près d'une fenêtre",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "badc9e025e8c5566",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "51% 60%"
+    },
+    "cadrage": "51% 60%",
+    "sujet": {
+      "x": 13.6,
+      "y": 25,
+      "l": 81.8,
+      "h": 60
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.65,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.44,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/infos-ouverture-480.webp",
+      "grok/infos-ouverture-800.webp",
+      "grok/infos-ouverture-1200.webp",
+      "grok/infos-ouverture-mobile-640.webp",
+      "grok/infos-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/infos-ouverture-480.webp": 30214,
+      "grok/infos-ouverture-800.webp": 78754,
+      "grok/infos-ouverture-1200.webp": 144172,
+      "grok/infos-ouverture-mobile-640.webp": 52426,
+      "grok/infos-ouverture-mobile-1080.webp": 126106
+    },
+    "media": "c.media({ nom: 'grok/infos-ouverture', alt: \"Une tasse de tisane et un carnet de lin fermé sur une table en chêne, près d'une fenêtre\", cadrage: '51% 60%', cadrageMobile: '51% 60%', sizes: '100vw', priorite: true })"
+  },
+  "grok/plaid-panier": {
+    "nom": "grok/plaid-panier",
+    "source": "recu/grok/infos-questions.jpg",
+    "role": "section-fond",
+    "alt": "Un panier tressé contenant un plaid de laine plié, au pied d'un fauteuil",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "1c0d66ee87cdb839",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      800,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "55% 71%",
+    "sujet": {
+      "x": 18.2,
+      "y": 0,
+      "l": 77.3,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 309,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/plaid-panier-480.webp",
+      "grok/plaid-panier-800.webp",
+      "grok/plaid-panier-1200.webp"
+    ],
+    "poids": {
+      "grok/plaid-panier-480.webp": 31990,
+      "grok/plaid-panier-800.webp": 83156,
+      "grok/plaid-panier-1200.webp": 151342
+    },
+    "media": "c.media({ nom: 'grok/plaid-panier', alt: \"Un panier tressé contenant un plaid de laine plié, au pied d'un fauteuil\", cadrage: '55% 71%', sizes: '100vw' })"
+  },
+  "grok/contact-ouverture": {
+    "nom": "grok/contact-ouverture",
+    "source": "recu/grok/contact-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Une porte d'entrée en bois peint entrouverte, une plante et un banc, dans la lumière d'automne",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "074808437ec5cf10",
+    "ratio": "16:9",
+    "largeurs": [
+      800,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "51% 61%"
+    },
+    "cadrage": "45% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-ouverture-800.webp",
+      "grok/contact-ouverture-1280.webp",
+      "grok/contact-ouverture-1920.webp",
+      "grok/contact-ouverture-mobile-640.webp",
+      "grok/contact-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/contact-ouverture-800.webp": 59986,
+      "grok/contact-ouverture-1280.webp": 140630,
+      "grok/contact-ouverture-1920.webp": 241176,
+      "grok/contact-ouverture-mobile-640.webp": 152128,
+      "grok/contact-ouverture-mobile-1080.webp": 268252
+    },
+    "media": "c.media({ nom: 'grok/contact-ouverture', alt: \"Une porte d'entrée en bois peint entrouverte, une plante et un banc, dans la lumière d'automne\", cadrage: '45% 55%', cadrageMobile: '51% 61%', sizes: '100vw', priorite: true })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "section-fond",
+    "alt": "Une pelote de laine argile emmêlée sur un parquet clair, un fil qui s'échappe",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "e5843adc6abe6f58",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 43%"
+    },
+    "cadrage": "65% 43%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.4,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1600.webp",
+      "grok/page-404-mobile-640.webp",
+      "grok/page-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 18334,
+      "grok/page-404-1280.webp": 51004,
+      "grok/page-404-1600.webp": 68408,
+      "grok/page-404-mobile-640.webp": 34366,
+      "grok/page-404-mobile-1080.webp": 63804
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Une pelote de laine argile emmêlée sur un parquet clair, un fil qui s'échappe\", cadrage: '65% 43%', cadrageMobile: '50% 43%', sizes: '100vw' })"
+  }
+}

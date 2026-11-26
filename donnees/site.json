@@ -1,0 +1,41 @@
+{
+  "nom": "Aurélie Clerckx",
+  "adresse": "https://aurelieclerckx-maquette.vercel.app",
+  "siteActuel": "www.aurelieclerckx-therapeute.be",
+  "version": 1,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "accompagnements",
+    "infos-pratiques",
+    "contact"
+  ],
+  "reservation": "https://booking.mobminder.com/centreparentissageaclerckx/",
+  "couleurs": {
+    "fond": "#F4F1EA",
+    "texte": "#1E2A24",
+    "voile": "#26332A",
+    "ouverture": "#26332A",
+    "menu": "#F4F1EA",
+    "theme": "#F4F1EA"
+  },
+  "formeVoile": "iris",
+  "contact": {
+    "telephone": "0498 72 06 72",
+    "telephoneLien": "+32498720672",
+    "whatsapp": "https://wa.me/32498720672",
+    "email": "aurelieclerckx.therapeute@gmail.com",
+    "adresse": "Centre Paren’tissage, rue Ernest Cosse 2, 1490 Court-Saint-Étienne",
+    "carte": "https://www.google.com/maps/search/?api=1&query=Rue+Ernest+Cosse+2+1490+Court-Saint-Etienne",
+    "instagram": "https://www.instagram.com/aurelieclerckx.therapeute/",
+    "facebook": "https://www.facebook.com/aurelieclerckx.therapeute/"
+  },
+  "polices": [
+    "/assets/fonts/petrona.woff2",
+    "/assets/fonts/albert-sans.woff2"
+  ],
+  "imagePartage": "portrait-aurelie-1200.webp",
+  "curseur": false
+}

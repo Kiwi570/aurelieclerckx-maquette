@@ -1,0 +1,9 @@
+[
+  { "nom": "Waterloo", "x": 60, "y": 100, "pos": "start" },
+  { "nom": "Genval", "x": 280, "y": 60, "pos": "haut" },
+  { "nom": "Rixensart", "x": 370, "y": 120, "pos": "bas" },
+  { "nom": "Lasne", "x": 250, "y": 215, "pos": "bas" },
+  { "nom": "Wavre", "x": 545, "y": 80, "pos": "haut" },
+  { "nom": "Ottignies", "x": 470, "y": 270, "pos": "end" },
+  { "nom": "Court-Saint-Étienne", "x": 465, "y": 395, "pos": "end", "cabinet": true }
+]

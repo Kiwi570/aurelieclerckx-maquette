@@ -1,0 +1,83 @@
+[
+  {
+    "id": "premiere",
+    "q": {
+      "fr": "Comment se passe la première rencontre ?"
+    },
+    "r": {
+      "fr": "On fait connaissance, et on fait le point sur ce qui vous amène et sur vos attentes. C’est aussi le moment de voir si la formule choisie vous convient."
+    }
+  },
+  {
+    "id": "suite",
+    "q": {
+      "fr": "Et les séances suivantes ?"
+    },
+    "r": {
+      "fr": "Elles s’adaptent à votre situation et à l’évolution du travail. Des outils ou des exercices peuvent être proposés, en séance ou entre deux rendez-vous."
+    }
+  },
+  {
+    "id": "exercices",
+    "q": {
+      "fr": "Est-ce que je devrai faire des exercices ?"
+    },
+    "r": {
+      "fr": "Les exercices sont des pistes, pas des obligations. Si une proposition ne vous convient pas, vous pouvez simplement le dire."
+    }
+  },
+  {
+    "id": "organisation",
+    "q": {
+      "fr": "Vous parlez d’organisation familiale : de quoi s’agit-il ?"
+    },
+    "r": {
+      "fr": "Pour les questions de charge du quotidien ou de répartition des tâches, Aurélie s’appuie sur sa formation en home organising : des outils concrets pour alléger la charge mentale, quand c’est utile."
+    }
+  },
+  {
+    "id": "seul",
+    "q": {
+      "fr": "Peut-on commencer seul pour une difficulté de couple ou de famille ?"
+    },
+    "r": {
+      "fr": "Oui. Une problématique de couple ou de famille peut d’abord être abordée en individuel, puis évoluer vers des séances de couple."
+    }
+  },
+  {
+    "id": "formule",
+    "q": {
+      "fr": "Quelle formule choisir ?"
+    },
+    "r": {
+      "fr": "En cas de doute, appelez, écrivez sur WhatsApp ou par e-mail : on en parle simplement avant de réserver."
+    }
+  },
+  {
+    "id": "combien",
+    "q": {
+      "fr": "Combien de séances faut-il prévoir ?"
+    },
+    "r": {
+      "fr": "Il s’agit d’une thérapie brève, sans nombre de séances fixé. Le suivi dépend de votre situation ; on fait régulièrement le point pour poursuivre, adapter ou espacer les rendez-vous."
+    }
+  },
+  {
+    "id": "annuler",
+    "q": {
+      "fr": "Et si je dois annuler ?"
+    },
+    "r": {
+      "fr": "Prévenez au moins 24 heures à l’avance : un rendez-vous non annulé dans ce délai pourra être dû. En cas d’imprévu de dernière minute, la séance peut passer en visio si c’est possible."
+    }
+  },
+  {
+    "id": "mutuelle",
+    "q": {
+      "fr": "Les séances sont-elles remboursées ?"
+    },
+    "r": {
+      "fr": "Les consultations ne sont actuellement pas remboursées par les mutuelles. Un cycle de 4 séances à tarif préférentiel est possible : demandez-en les modalités."
+    }
+  }
+]

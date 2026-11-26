@@ -1,0 +1,102 @@
+[
+  {
+    "id": "individuel",
+    "image": "grok/individuel",
+    "titre": {
+      "fr": "Thérapie individuelle"
+    },
+    "court": {
+      "fr": "Seul"
+    },
+    "phrase": {
+      "fr": "Prendre du recul, mieux se comprendre et faire évoluer ses relations."
+    },
+    "duree": {
+      "fr": "45 min"
+    },
+    "prix": {
+      "fr": "65 €"
+    },
+    "alt": {
+      "fr": "Un fauteuil près d’une grande fenêtre, un plaid de laine plié sur l’accoudoir et une tasse fumante"
+    },
+    "pourQui": {
+      "fr": [
+        "Vous traversez une période difficile",
+        "Vous souhaitez mieux comprendre vos émotions",
+        "Vous voulez améliorer vos relations",
+        "Vous vous sentez dépassé par le quotidien"
+      ]
+    },
+    "note": {
+      "fr": "Une difficulté de couple ou de famille peut aussi se travailler d’abord en individuel, puis évoluer vers des séances de couple."
+    }
+  },
+  {
+    "id": "couple",
+    "image": "grok/couple",
+    "titre": {
+      "fr": "Thérapie de couple"
+    },
+    "court": {
+      "fr": "À deux"
+    },
+    "phrase": {
+      "fr": "Retrouver le dialogue, mieux se comprendre et avancer ensemble face aux difficultés."
+    },
+    "duree": {
+      "fr": "60 min"
+    },
+    "prix": {
+      "fr": "80 €"
+    },
+    "alt": {
+      "fr": "Deux tasses côte à côte sur une table en chêne clair, deux chaises légèrement tournées l’une vers l’autre"
+    },
+    "pourQui": {
+      "fr": [
+        "Des conflits qui reviennent",
+        "De l’éloignement",
+        "Une communication difficile",
+        "Une période de changement",
+        "L’envie de prévenir, avant que les difficultés s’installent"
+      ]
+    },
+    "note": {
+      "fr": "Venir avant que tout se tende, c’est aussi une bonne raison de consulter."
+    }
+  },
+  {
+    "id": "famille",
+    "image": "grok/famille",
+    "titre": {
+      "fr": "Thérapie familiale"
+    },
+    "court": {
+      "fr": "En famille"
+    },
+    "phrase": {
+      "fr": "Apaiser les tensions, améliorer la communication et retrouver l’équilibre familial."
+    },
+    "duree": {
+      "fr": "60 min"
+    },
+    "prix": {
+      "fr": "80 €"
+    },
+    "alt": {
+      "fr": "Une entrée de maison bien rangée : des manteaux de trois tailles aux patères et des chaussures alignées"
+    },
+    "pourQui": {
+      "fr": [
+        "Des tensions fréquentes",
+        "Une communication difficile",
+        "Des parents surchargés",
+        "Un changement de vie : séparation, recomposition, adolescence, naissance, deuil"
+      ]
+    },
+    "note": {
+      "fr": "Une approche systémique, qui regarde la famille comme un tout."
+    }
+  }
+]

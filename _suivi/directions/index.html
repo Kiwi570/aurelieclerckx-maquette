@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurélie Clerckx · trois directions</title>
+<style>
+@font-face{font-family:Petrona;src:url(polices/petrona-latin-wght-normal.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:Petrona;font-style:italic;src:url(polices/petrona-latin-wght-italic.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:Albert;src:url(polices/albert-sans-latin-wght-normal.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:Gloock;src:url(polices/gloock-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Instrument;src:url(polices/instrument-sans-latin-wght-normal.woff2) format("woff2");font-weight:400 700}
+@font-face{font-family:Bricolage;src:url(polices/bricolage-grotesque-latin-wght-normal.woff2) format("woff2");font-weight:200 800}
+@font-face{font-family:Onest;src:url(polices/onest-latin-wght-normal.woff2) format("woff2");font-weight:100 900}
+*{box-sizing:border-box;margin:0}
+body{font:15px/1.5 system-ui,sans-serif;background:#e9e6e0;color:#222;padding:28px}
+h1{font:600 22px/1.2 system-ui;margin-bottom:4px}
+.sous{color:#555;margin-bottom:22px}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.dir{border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.ecran{padding:30px 28px 26px;min-height:330px;position:relative;overflow:hidden}
+.nom{font:600 12px/1 system-ui;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px;opacity:.75}
+.titre{font-size:46px;line-height:1.02;margin-bottom:14px;position:relative;z-index:2}
+.texte{max-width:30ch;position:relative;z-index:2}
+.btn{display:inline-block;margin-top:18px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:14px;position:relative;z-index:2}
+.info{padding:20px 26px 24px;font-size:13.5px;line-height:1.5}
+.info h3{font:600 11px/1 system-ui;letter-spacing:.1em;text-transform:uppercase;color:#777;margin:16px 0 7px}
+.info h3:first-child{margin-top:0}
+.pal{display:flex;gap:6px}
+.pal div{flex:1;border-radius:10px;height:62px;padding:6px 7px;font:600 10.5px/1.25 ui-monospace,monospace;display:flex;flex-direction:column;justify-content:flex-end}
+ol{padding-left:18px}
+.reco{position:absolute;top:22px;right:22px;font:700 11px/1 system-ui;letter-spacing:.06em;padding:7px 10px;border-radius:99px;z-index:3}
+/* A */
+.a .ecran{background:#F4F1EA;color:#1E2A24;font-family:Albert}
+.a .titre{font-family:Petrona;font-weight:430;letter-spacing:-.01em}
+.a .titre em{color:#A84F35;font-weight:400}
+.a .btn{background:#2D5444;color:#fff}
+.a .reco{background:#2D5444;color:#fff}
+.a svg{position:absolute;right:-30px;bottom:-24px;width:300px;z-index:1}
+/* B */
+.b .ecran{background:#14221C;color:#F1ECE3;font-family:Instrument}
+.b .titre{font-family:Gloock;font-size:48px}
+.b .titre span{color:#E2A65A}
+.b .btn{background:#E2A65A;color:#14221C}
+.b .halo{position:absolute;width:420px;height:420px;right:-120px;top:-60px;border-radius:50%;background:radial-gradient(circle,rgba(226,166,90,.42),rgba(226,166,90,0) 65%);z-index:1}
+/* C */
+.c .ecran{background:#F7F4EF;color:#1F2B36;font-family:Onest}
+.c .titre{font-family:Bricolage;font-weight:760;font-size:50px;letter-spacing:-.035em;line-height:.95}
+.c .titre span{color:#C2573F}
+.c .btn{background:#2F4A62;color:#fff}
+.c .galets{position:absolute;right:18px;bottom:20px;width:190px;height:150px;z-index:1}
+.c .g{position:absolute;border-radius:50% 46% 52% 48%/55% 50% 50% 45%}
+.note{margin-top:20px;color:#555;font-size:13px}
+</style>
+</head>
+<body>
+<h1>Aurélie Clerckx · trois directions pour la maquette</h1>
+<p class="sous">Premier écran esquissé, palette (contraste du texte des boutons mesuré), typographies, plan de l'accueil et idée qui relie le site. Une seule vraie photo pour l'instant (son portrait) : les lieux et les ambiances viendront de Grok, sans visage.</p>
+<div class="grille">
+
+<section class="dir a">
+ <div class="ecran">
+  <span class="reco">RECOMMANDÉE</span>
+  <p class="nom">A · Le fil qui se dénoue</p>
+  <p class="titre">Retrouver <em>sa place</em>, ensemble.</p>
+  <p class="texte">Thérapeute familiale et conjugale à Court-Saint-Étienne, au cabinet, chez vous ou en visio.</p>
+  <span class="btn">Prendre rendez-vous</span>
+  <svg viewBox="0 0 300 260" fill="none"><path d="M20 210c40-10 30-60 70-62s20 50 60 40 10-70 50-80 40 40 20 70-90 40-110 0 30-90 80-96 70 30 60 80-60 60-90 40" stroke="#C06A4C" stroke-width="3.2" stroke-linecap="round"/><ellipse cx="190" cy="140" rx="74" ry="96" stroke="#2D5444" stroke-width="2" stroke-dasharray="2 7" stroke-linecap="round"/></svg>
+ </div>
+ <div class="info">
+  <h3>Ambiance</h3>
+  <p>Clair, doux et lumineux. Papier de lin, vert forêt de son logo, un fil de laine argile. Photos d'intérieurs calmes et de matières en grand.</p>
+  <h3>Palette</h3>
+  <div class="pal"><div style="background:#F4F1EA;color:#1E2A24;outline:1px solid #ddd">#F4F1EA<br>fond lin</div><div style="background:#E3E9E0;color:#1E2A24">#E3E9E0<br>sauge pâle</div><div style="background:#1F3A30;color:#F4F1EA">#1F3A30<br>forêt</div><div style="background:#2D5444;color:#fff">#2D5444<br>boutons 8,5:1</div><div style="background:#A84F35;color:#fff">#A84F35<br>fil, un mot</div></div>
+  <h3>Typographies</h3>
+  <p><b style="font:500 17px Petrona">Petrona</b> (titres, un mot en italique) · <b style="font:600 14px Albert">Albert Sans</b> (texte, 17 px)</p>
+  <h3>Idée qui relie le site</h3>
+  <p>Le cocon de son logo et le « tissage » du centre Paren'tissage : un seul fil. À l'ouverture, un fil emmêlé se dénoue et dessine un cocon autour de son portrait. Il ne revient que deux fois : sur les quatre phrases (chaque nœud se défait au défilement) et dans l'appel final.</p>
+  <h3>Plan de l'accueil (9 écrans)</h3>
+  <ol><li>Ouverture : titre, lieux, bouton, portrait dans le cocon</li><li>« Vous vous reconnaissez ? » les quatre phrases</li><li>Trois accompagnements, durée et prix visibles</li><li>Comment ça se passe, en quatre temps</li><li>Aurélie : parcours et façon de travailler</li><li>Cabinet, à domicile (carte des communes), visio</li><li>Tarifs en bref, sur fond forêt</li><li>Le blog : deux articles</li><li>Appel final : rendez-vous, téléphone, WhatsApp</li></ol>
+  <h3>Animations</h3>
+  <p>Fil tracé au défilement, titres en lignes, cartes en cascade, portrait en parallaxe, communes qui s'allument sur la carte, boutons magnétiques. Niveau visé : Agence AE, Nolanis.</p>
+ </div>
+</section>
+
+<section class="dir b">
+ <div class="ecran">
+  <div class="halo"></div>
+  <p class="nom">B · Le cocon du soir</p>
+  <p class="titre">Quand la maison <span>se pose</span>, on se parle.</p>
+  <p class="texte">Couples, familles, personnes seules : un espace d'écoute à Court-Saint-Étienne.</p>
+  <span class="btn">Prendre rendez-vous</span>
+ </div>
+ <div class="info">
+  <h3>Ambiance</h3>
+  <p>Chaud et feutré : l'heure du soir où la maison se calme. Ouverture, phrases et appel final dans la nuit vert sapin ; tout ce qui est utile (offres, tarifs, lieux) en lin clair.</p>
+  <h3>Palette</h3>
+  <div class="pal"><div style="background:#14221C;color:#F1ECE3">#14221C<br>nuit sapin</div><div style="background:#F1ECE3;color:#14221C;outline:1px solid #ddd">#F1ECE3<br>lin</div><div style="background:#2A3B32;color:#F1ECE3">#2A3B32<br>sapin doux</div><div style="background:#E2A65A;color:#14221C">#E2A65A<br>boutons 7,7:1</div></div>
+  <h3>Typographies</h3>
+  <p><b style="font:400 18px Gloock">Gloock</b> (titres, un mot en miel) · <b style="font:600 14px Instrument">Instrument Sans</b> (texte)</p>
+  <h3>Idée qui relie le site</h3>
+  <p>La lampe du salon : un halo chaud suit le pointeur dans l'ouverture (WebGL léger, une simple lueur sur téléphone). Les quatre phrases s'éclairent une à une comme des fenêtres le soir, puis le jour se lève sur les sections claires.</p>
+  <h3>Plan de l'accueil (9 écrans)</h3>
+  <ol><li>Ouverture de nuit, halo qui suit la main</li><li>Les quatre phrases qui s'allument</li><li>Trois accompagnements (clair)</li><li>Comment ça se passe</li><li>Aurélie</li><li>Où se rencontrer</li><li>Tarifs</li><li>Le blog</li><li>Appel final de nuit</li></ol>
+  <h3>Animations</h3>
+  <p>Halo au pointeur, fenêtres qui s'allument, passage nuit vers jour au défilement, titres en lettres, cartes inclinées. Niveau visé : Ice Attitude, Laure Polin.</p>
+ </div>
+</section>
+
+<section class="dir c">
+ <div class="ecran">
+  <p class="nom">C · Chacun sa place</p>
+  <p class="titre">Chacun <span>sa place</span>, tous ensemble.</p>
+  <p class="texte">Thérapie de couple, familiale et individuelle en Brabant wallon.</p>
+  <span class="btn">Prendre rendez-vous</span>
+  <div class="galets"><i class="g" style="width:70px;height:58px;background:#A9BDA2;left:10px;top:60px"></i><i class="g" style="width:52px;height:46px;background:#E3A28D;left:84px;top:22px"></i><i class="g" style="width:40px;height:34px;background:#2F4A62;left:120px;top:84px"></i><i class="g" style="width:30px;height:26px;background:#E8C66A;left:72px;top:104px"></i></div>
+ </div>
+ <div class="info">
+  <h3>Ambiance</h3>
+  <p>Clair, coloré et rond. Formes plates dessinées en code, grands titres serrés, beaucoup d'air. Plus ludique, très moderne.</p>
+  <h3>Palette</h3>
+  <div class="pal"><div style="background:#F7F4EF;color:#1F2B36;outline:1px solid #ddd">#F7F4EF<br>riz</div><div style="background:#A9BDA2;color:#1F2B36">#A9BDA2<br>sauge</div><div style="background:#E3A28D;color:#1F2B36">#E3A28D<br>argile rose</div><div style="background:#2F4A62;color:#fff">#2F4A62<br>boutons 9,2:1</div></div>
+  <h3>Typographies</h3>
+  <p><b style="font:760 17px Bricolage">Bricolage Grotesque</b> (titres très grands) · <b style="font:500 14px Onest">Onest</b> (texte)</p>
+  <h3>Idée qui relie le site</h3>
+  <p>Des galets de couleur : un pour soi, deux pour le couple, quatre pour la famille. Dans l'ouverture, on peut les pousser ; ils reviennent toujours se ranger en cercle, chacun à sa place.</p>
+  <h3>Plan de l'accueil (9 écrans)</h3>
+  <ol><li>Ouverture avec les galets à pousser</li><li>Les quatre phrases en bulles</li><li>Trois accompagnements : 1, 2 ou 4 galets</li><li>Comment ça se passe</li><li>Aurélie</li><li>Où se rencontrer</li><li>Tarifs</li><li>Le blog</li><li>Appel final</li></ol>
+  <h3>Animations</h3>
+  <p>Galets à physique douce, formes qui se recomposent au défilement, titres géants en mots, cartes qui s'empilent. Niveau visé : Cool Canyoning, Nolanis.</p>
+ </div>
+</section>
+
+</div>
+<p class="note">Communes à toutes les directions : prix et durées visibles dès l'accueil, lieux (cabinet, domicile, visio) bien rangés, rendez-vous en un geste, aucun titre « psychothérapeute » ni promesse de résultat, aucune personne générée présentée comme patiente.</p>
+</body>
+</html>
