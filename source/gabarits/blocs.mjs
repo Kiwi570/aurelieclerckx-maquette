@@ -3,16 +3,20 @@ import { html, brut } from '../../outils/gabarit.mjs';
 import { ext, email } from './commun.mjs';
 
 /* Carte des communes desservies à domicile, autour du cabinet (schéma, positions réelles approximatives). */
-export function carteCommunes(c) {
+export function carteCommunes(c, { interactive = false } = {}) {
   return html`<figure class="communes" data-effet="communes">
       <div class="communes-carte" role="img" aria-label="${c.s('accueil.lieux.carte')}" data-visuel>
         <svg viewBox="0 0 600 440" preserveAspectRatio="none" aria-hidden="true" focusable="false">
           <path class="communes-zone" d="M30 100 C 60 30, 250 20, 400 40 C 520 55, 600 50, 585 120 C 570 190, 520 230, 520 300 C 520 380, 520 430, 460 432 C 400 434, 405 380, 410 340 C 415 300, 330 270, 240 250 C 140 228, 10 190, 30 100 Z" pathLength="1"/>
-          ${c.donnees.communes.map((v, i) => html`<g class="commune${v.cabinet ? ' commune--cabinet' : ''}" style="--i:${i}"><circle cx="${v.x}" cy="${v.y}" r="${v.cabinet ? 9 : 6}"/>${v.cabinet ? html`<circle class="commune-anneau" cx="${v.x}" cy="${v.y}" r="18"/>` : ''}</g>`)}
+          ${c.donnees.communes.map((v, i) => html`<g class="commune${v.cabinet ? ' commune--cabinet' : ''}" style="--i:${i}" data-commune="${v.nom}"><circle cx="${v.x}" cy="${v.y}" r="${v.cabinet ? 9 : 6}"/>${v.cabinet ? html`<circle class="commune-anneau" cx="${v.x}" cy="${v.y}" r="18"/>` : ''}</g>`)}
         </svg>
         ${c.donnees.communes.map((v, i) => html`<span class="commune-nom commune-nom--${v.pos}${v.cabinet ? ' commune-nom--cabinet' : ''}" style="left:${(v.x / 6).toFixed(2)}%;top:${(v.y / 4.4).toFixed(2)}%;--i:${i}" data-repere aria-hidden="true">${v.nom}${v.cabinet ? html`<small>${c.t('accueil.lieux.cabinetRepere')}</small>` : ''}</span>`)}
       </div>
       <figcaption>${c.t('accueil.lieux.carteLegende')}</figcaption>
+      ${interactive ? html`<div class="communes-choix" data-communes-choix>
+        <ul aria-label="${c.s('accueil.lieux.communesTitre')}">${c.donnees.communes.map((v) => html`<li><button type="button" class="commune-bouton" aria-pressed="false" data-commune="${v.nom}" data-texte="${v.cabinet ? c.s('accueil.lieux.iciCabinet') : c.s('accueil.lieux.ici').replace('{commune}', v.nom)}">${v.nom}</button></li>`)}</ul>
+        <p class="communes-info" aria-live="polite" data-communes-info>${c.t('accueil.lieux.choisir')}</p>
+      </div>` : ''}
     </figure>`;
 }
 

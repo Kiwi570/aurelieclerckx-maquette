@@ -1,42 +1,45 @@
 # Rapport d’audit
 
-Projet : `aurelieclerckx-maquette` · 26/11/2026 12:06:12 · 15 min · 5 page(s) · audit standard
+Projet : `aurelieclerckx-maquette` · 26/11/2026 15:16:52 · 5 min · 1 page(s) · audit RAPIDE : ne vaut pas pour une livraison
 
 ## Résumé
 
 - Statut : **tout a tourné, aucun échec**
-- Passe : `20261126-105139-standard` · version ?v=1
+- Passe : `20261126-141202-rapide` · version ?v=2
 - Échecs : **0**
-- À regarder : **10**
+- À regarder : **5**
 - Non lancé : **1**
-- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), grille wouahou (4), mesures (55), balayage (4), films d’ouverture (8), films de transition (8), bords de l’écran (5), intro accélérable et passable (7), menu (1), clavier (5), liens et boutons (5), liens profonds (14), liens vers la page en cours (4), changements de hauteur (4), fluidité (8), défilement selon l’appareil (5), mouvement (8), effets du plan (9), souris immobile (4), vitesse (4), captures (1)
+- Contrôles passés : vercel.json (1), .vercelignore (1), robots.txt (1), numéro de version (1), langues (1), grille wouahou (6), mesures (6), films d’ouverture (2), films de transition (2), bords de l’écran (1), intro accélérable et passable (7), menu (1), clavier (1), liens et boutons (1), liens profonds (10), liens vers la page en cours (1), changements de hauteur (1), fluidité (2), défilement selon l’appareil (5), mouvement (2), effets du plan (10), souris immobile (1), vitesse (1), captures (1)
 
 ## Grille wouahou
 
 | Point | État | Détail |
 |---|---|---|
-| 1. L’effet signature se manipule | ✗ absent | aucun data-grille="manipuler" sur l’accueil |
+| 1. L’effet signature se manipule | ✓ présent | accueil |
 | 2. L’intro devient la page | ✓ présent | objet d’ouverture sur 4 page(s), versObjet dans l’intro |
 | 3. La transition reprend le motif | ✓ présent | voile en iris |
 | 4. Quelque chose relie les sections et les pages | ✓ présent | sur les 4 page(s) |
 | 5. Un titre fait l’événement sur chaque page | ✗ absent | sur aucune page |
 | 6. La scène est un geste du métier | · sans objet | aucune scène épinglée marquée ni galerie générique |
-| 7. L’action principale a un retour physique | ✗ absent | sur aucune page |
+| 7. L’action principale a un retour physique | ✓ présent | sur / |
 
 Le script vérifie les marques (`data-grille`, `data-iris-centre`, forme du voile, `versObjet`) ; la force et la justesse de chaque point se jugent sur les captures et les films.
 
-## Passes de cette version (?v=1)
+## Passes de cette version (?v=2)
 
 Chaque passe garde son rapport dans `_audit/passes/` : une relance ciblée ne fait pas disparaître la preuve d’une passe plus large.
 
 | Passe | Niveau | Pages | Étapes | Échecs | À regarder | Non lancé | Statut |
 |---|---|---|---|---:|---:|---:|---|
-| 20261126-100247-rapide-cible | rapide | /,/accompagnements,/infos-pratiques,/contact | toutes | 16 | 25 | 1 | échecs |
-| 20261126-101652-rapide-cible-partiel | rapide | /,/accompagnements,/contact,/infos-pratiques | fichiers, mesures | 1 | 6 | 0 | échecs |
-| 20261126-102837-standard | standard | toutes | toutes | 4 | 10 | 1 | échecs |
-| 20261126-104419-complet-partiel | complet | toutes | fichiers, mesures, ecran | 2 | 6 | 0 | échecs |
-| 20261126-104924-complet-cible-partiel | complet | /,/infos-pratiques | fichiers, mesures | 0 | 5 | 0 | complet |
-| **20261126-105139-standard** (celle-ci) | standard | toutes | toutes | 0 | 10 | 1 | complet |
+| 20261126-125156-standard | standard | toutes | toutes | 7 | 11 | 1 | échecs |
+| 20261126-130723-standard-cible-partiel | standard | /,/accompagnements | fichiers, mesures, parcours | 0 | 4 | 0 | complet |
+| 20261126-131053-complet-partiel | complet | toutes | fichiers, mesures, ecran | 0 | 6 | 0 | complet |
+| 20261126-131834-standard | standard | toutes | toutes | 1 | 8 | 1 | échecs |
+| 20261126-134016-standard-cible-partiel | standard | /,/infos-pratiques | fichiers, parcours | 1 | 2 | 0 | échecs |
+| 20261126-134433-standard-cible-partiel | standard | /,/infos-pratiques | fichiers, parcours | 0 | 2 | 0 | complet |
+| 20261126-135140-standard | standard | toutes | toutes | 0 | 7 | 1 | complet |
+| 20261126-140622-complet-partiel | complet | toutes | fichiers, mesures, ecran | 0 | 5 | 0 | complet |
+| **20261126-141202-rapide** (celle-ci) | rapide | toutes | toutes | 0 | 5 | 1 | complet |
 
 ## Échecs
 
@@ -44,33 +47,22 @@ Aucun.
 
 ## À regarder
 
-### « à compléter » visible (1)
+### « à compléter » visible (2)
 
+- **« à compléter » visible** — `accompagnements.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
 - **« à compléter » visible** — `contact.html` — 1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)
-
-### grille : effet signature qui ne se manipule pas (point 1) (1)
-
-- **grille : effet signature qui ne se manipule pas (point 1)** — `/` — aucun élément data-grille="manipuler" sur l’accueil : objet à attraper, faire tourner ou glisser (module objet-a-faire-tourner, lumiere-au-pointeur…)
 
 ### grille : aucun titre ne fait l’événement (point 5) (1)
 
 - **grille : aucun titre ne fait l’événement (point 5)** — sur aucune page : titre fabriqué par le métier, axe de police animé ou titre joué avec l’image (modules axes-au-defilement, titre-cousu, texte-grave-en-direct), marqué data-grille="typo"
 
-### grille : action principale sans retour physique (point 7) (1)
+### section sans visuel (1)
 
-- **grille : action principale sans retour physique (point 7)** — ajout au panier, réservation, envoi ou filtre : quelque chose de l’objet part, se pose ou se transforme (module envol-vers-le-panier, tampon « reçu »), marqué data-grille="retour"
-
-### section sans visuel (5)
-
-- **section sans visuel** — `/` — section#reconnaitre « Vous vous reconnaissez ? Si l’une de ces phrases v » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(768×1024 normal, 390×844 normal, 320×568 normal, 844×390 normal, 390×844 sansJs, 1920×1080 normal, +5)_
-- **section sans visuel** — `/contact` — section#question « Une question avant de réserver ? Laissez un messag » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(320×568 normal, 390×844 normal, 390×844 sansJs, 390×844 sansWebgl, 320×568 sansJs)_
-- **section sans visuel** — `/infos-pratiques` — section#tarifs « Les tarifs. Tarifs des séances Formule Durée Tarif » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 320×568 normal, 768×1024 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
-- **section sans visuel** — `/infos-pratiques` — section#rythme « À quel rythme ? Une thérapie brève, sans nombre de » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 320×568 normal, 390×844 sansJs, 390×844 sansWebgl, 320×568 sansJs)_
-- **section sans visuel** — `/infos-pratiques` — section#lieux « Au cabinet, chez vous ou en visio. Au cabinet Cent » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 320×568 normal, 768×1024 normal, 844×390 normal, 390×844 sansJs, 1366×768 normal, +5)_
+- **section sans visuel** — `/` — section#reconnaitre « Vous vous reconnaissez ? Si l’une de ces phrases v » — une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11) _(390×844 normal, 390×844 sansWebgl, 390×844 sansJs, 320×568 sansJs)_
 
 ### rechargement au milieu de la page (1)
 
-- **rechargement au milieu de la page** — `/infos-pratiques` — écran différent à la même position après rechargement (5.2 %), voir comparaisons/rechargement-infos-pratiques-*.png _(1366×768)_
+- **rechargement au milieu de la page** — `/` — écran différent à la même position après rechargement (39.9 %), voir comparaisons/rechargement-*.png _(1366×768)_
 
 ## Non lancé
 
@@ -86,39 +78,20 @@ Aucun.
 
 ## Repères
 
-- Numéro de version des fichiers : ?v=1
-- Journal v1 : 5 étape(s) notée(s), 38 min de travail pour 115 min de budget, 36 min d’attente de l’utilisateur.
-- Journal : « images Grok reçues, posées, puis aperçu de l'accueil en films (attente de la réponse notée à part) » 10 min pour 5 prévues.
-- Audit standard : étapes lourdes sur /, /accompagnements, /contact, /infos-pratiques.
+- Numéro de version des fichiers : ?v=2
+- Journal v2 : 3 étape(s) notée(s), 99 min de travail pour 200 min de budget, 0 min d’attente de l’utilisateur.
+- Journal : « audit, corrections et livraison » 80 min pour 30 prévues.
+- Audit rapide : étapes lourdes sur /.
 - Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.
-- Ouverture / (1366×768) : 2898 ms depuis le premier octet
-- Ouverture /accompagnements (1366×768) : 2771 ms depuis le premier octet
-- film de l'ouverture /accompagnements 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
-- Ouverture /contact (1366×768) : 2780 ms depuis le premier octet
-- film de l'ouverture /contact 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)
-- Ouverture /infos-pratiques (1366×768) : 2907 ms depuis le premier octet
-- Ouverture / (390×844) : 2870 ms depuis le premier octet
-- Ouverture /accompagnements (390×844) : 2763 ms depuis le premier octet
-- Ouverture /contact (390×844) : 2761 ms depuis le premier octet
-- Ouverture /infos-pratiques (390×844) : 2906 ms depuis le premier octet
-- Bords de l’écran : 438 images d’intro, 22 de voile et 96 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
+- Balayage des largeurs : non fait en audit rapide.
+- Ouverture / (1366×768) : 2903 ms depuis le premier octet
+- Ouverture / (390×844) : 2858 ms depuis le premier octet
+- Bords de l’écran : 82 images d’intro, 7 de voile et 19 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.
 - Aucun parcours propre au projet (_audit/parcours.mjs) : filtres, calculateurs, panier, réservation, fenêtres testés seulement par les contrôles généraux.
 - Tient dans l'écran / : aucune section épinglée ou plein écran.
-- Tient dans l'écran /accompagnements : aucune section épinglée ou plein écran.
-- Tient dans l'écran /contact : aucune section épinglée ou plein écran.
-- Tient dans l'écran /infos-pratiques : aucune section épinglée ou plein écran.
-- Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 362, tâche la plus longue 0 ms
-- Fluidité /accompagnements 1366×768 (molette) : 0 % d'images lentes sur 269, tâche la plus longue 0 ms
-- Fluidité /contact 1366×768 (molette) : 0 % d'images lentes sur 179, tâche la plus longue 0 ms
-- Fluidité /infos-pratiques 1366×768 (molette) : 0 % d'images lentes sur 221, tâche la plus longue 0 ms
-- Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1347, tâche la plus longue 0 ms
-- Fluidité /accompagnements 390×844 (doigt) : 0 % d'images lentes sur 1338, tâche la plus longue 0 ms
-- Fluidité /contact 390×844 (doigt) : 0 % d'images lentes sur 1335, tâche la plus longue 0 ms
-- Fluidité /infos-pratiques 390×844 (doigt) : 0 % d'images lentes sur 1337, tâche la plus longue 0 ms
-- Vitesse / : 0.37 s de calcul au chargement (téléphone ralenti).
-- Vitesse /accompagnements : 0.26 s de calcul au chargement (téléphone ralenti).
-- Vitesse /contact : 0.27 s de calcul au chargement (téléphone ralenti).
-- Vitesse /infos-pratiques : 0.27 s de calcul au chargement (téléphone ralenti).
+- Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 400, tâche la plus longue 0 ms
+- Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1343, tâche la plus longue 0 ms
+- Vitesse / : 0.46 s de calcul au chargement (téléphone ralenti).
 
 ## Fichiers
 

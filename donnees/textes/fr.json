@@ -81,7 +81,14 @@
       "p2": "« On se dispute tout le temps. »",
       "p3": "« J’ai l’impression qu’on ne se comprend plus. »",
       "p4": "« Je ne sais plus quelle est ma place. »",
-      "texte": "Si l’une de ces phrases vous parle, prenons le temps de comprendre ce qui se joue dans vos relations."
+      "texte": "Si l’une de ces phrases vous parle, prenons le temps de comprendre ce qui se joue dans vos relations.",
+      "indice": "Touchez la phrase qui vous parle",
+      "indiceSouris": "Cliquez sur la phrase qui vous parle",
+      "denouer": "Dénouer",
+      "p1r": "Quand on porte tout, une thérapie individuelle aide à prendre du recul. Si toute la maison est concernée, la thérapie familiale regarde l’ensemble.",
+      "p2r": "Des conflits qui reviennent : c’est le cœur de la thérapie de couple. Si les disputes touchent toute la famille, la thérapie familiale.",
+      "p3r": "Retrouver le dialogue et mieux se comprendre : c’est l’objet de la thérapie de couple.",
+      "p4r": "Retrouver sa place, c’est l’objectif de la thérapie familiale. On peut aussi commencer seul, en individuel."
     },
     "offre": {
       "surtitre": "Accompagnements",
@@ -90,7 +97,9 @@
       "texte": "Chaque accompagnement est personnalisé et avance à votre rythme, au cabinet, à domicile ou en visio.",
       "plus": "En savoir plus",
       "reserver": "Réserver",
-      "ateliers": "Ateliers collectifs et groupes de parole : en préparation."
+      "ateliers": "Ateliers collectifs et groupes de parole : en préparation.",
+      "decouvrir": "Découvrir",
+      "lieux": "Cabinet · domicile · visio"
     },
     "demarche": {
       "surtitre": "Comment ça se passe",
@@ -149,7 +158,12 @@
       "acces": "Voir l’accès",
       "carte": "Schéma des communes desservies à domicile, autour du cabinet de Court-Saint-Étienne",
       "carteLegende": "Schéma indicatif",
-      "cabinetRepere": "Cabinet"
+      "cabinetRepere": "Cabinet",
+      "choisir": "Choisissez une commune pour voir les conditions de déplacement.",
+      "communesTitre": "Les communes",
+      "ici": "{commune} : Aurélie se déplace chez vous, sans supplément en journée en semaine, 15 € de plus après 19 h ou le week-end.",
+      "iciCabinet": "Court-Saint-Étienne : le cabinet est ici, au centre Paren’tissage. Aurélie se déplace aussi à domicile dans la commune.",
+      "domicileCourt": "Dans l’est du Brabant wallon et les communes voisines : choisissez une commune sur la carte pour voir les conditions."
     },
     "appel": {
       "titre": "Faire le",
@@ -157,6 +171,35 @@
       "texte": "Réservez en ligne, au cabinet ou à domicile. Vous hésitez sur la formule ? Appelez, écrivez sur WhatsApp ou par e-mail : on en parle simplement.",
       "reserver": "Réserver en ligne",
       "alt": "Une porte entrouverte sur un couloir baigné de lumière douce"
+    },
+    "formule": {
+      "surtitre": "Votre séance",
+      "titre": "Trouver ma formule en trois gestes.",
+      "texte": "Trois choix, et la séance qui vous correspond s’affiche avec sa durée et son prix.",
+      "q1": "Pour qui ?",
+      "moi": "Pour moi",
+      "couple": "Pour nous deux",
+      "famille": "Pour la famille",
+      "q2": "Où ?",
+      "cabinet": "Au cabinet",
+      "domicile": "Chez moi",
+      "visio": "En visio",
+      "q3": "Quand ?",
+      "jour": "En journée, en semaine",
+      "soir": "Après 19 h ou le week-end",
+      "resultat": "Votre séance",
+      "lieuCabinet": "Au cabinet, centre Paren’tissage, à Court-Saint-Étienne.",
+      "lieuDomicile": "Chez vous, dans l’est du Brabant wallon.",
+      "lieuVisio": "En visio, sur un rendez-vous convenu ensemble.",
+      "noteCabinet": "Les créneaux disponibles sont dans l’agenda en ligne, qui s’ouvre dans un nouvel onglet.",
+      "noteDomicileJour": "Sans supplément en journée en semaine.",
+      "noteDomicileSoir": "Dont 15 € de supplément après 19 h ou le week-end.",
+      "noteVisio": "La visio se fixe en dehors des créneaux habituels : écrivez ou appelez pour convenir d’un moment.",
+      "cycle": "Un cycle de 4 séances à tarif préférentiel est possible, et les séances ne sont pas remboursées par les mutuelles.",
+      "reserver": "Réserver cette séance",
+      "convenir": "Convenir d’un rendez-vous",
+      "question": "Poser une question",
+      "infos": "Toutes les infos pratiques"
     }
   },
   "accompagnements": {
@@ -167,7 +210,8 @@
       "texte": "Chaque accompagnement est personnalisé. L’objectif : comprendre ce qui se joue, donner du sens et trouver des pistes concrètes.",
       "info": "45 min · 65 € en individuel · 60 min · 80 € en couple ou en famille",
       "alt": "Un fauteuil, une chaise et un petit tabouret réunis autour d’un tapis rond dans une pièce lumineuse",
-      "sommaire": "Aller à un accompagnement"
+      "sommaire": "Aller à un accompagnement",
+      "onglets": "Choisir un accompagnement"
     },
     "pourQui": "Pour qui ?",
     "duree": "Durée",
@@ -179,9 +223,13 @@
       "titre": "Ateliers collectifs et",
       "titreMot": "groupes de parole.",
       "etat": "En préparation",
-      "texte": "Les ateliers collectifs et les groupes de parole sont en préparation. Pour être tenu au courant, écrivez simplement à Aurélie.",
+      "texte": "Les ateliers collectifs et les groupes de parole sont en préparation. Laissez votre e-mail : vous serez prévenu à leur ouverture.",
       "action": "Être tenu au courant",
-      "alt": "Des chaises vides disposées en cercle dans une salle claire aux grandes fenêtres"
+      "alt": "Des chaises vides disposées en cercle dans une salle claire aux grandes fenêtres",
+      "email": "Votre e-mail",
+      "prevenir": "Prévenez-moi",
+      "donnees": "Votre e-mail sert uniquement à vous prévenir de l’ouverture des ateliers. Politique de confidentialité : à compléter.",
+      "envoi": "Inscription simulée : rien n’a été envoyé. Sur le site final, vous serez prévenu à l’ouverture des ateliers."
     },
     "hesiter": {
       "titre": "Pas sûr de la",
@@ -216,7 +264,8 @@
       "cycle": "Cycle de 4 séances",
       "cycleTarif": "tarif préférentiel, sur demande",
       "tiret": "selon la formule",
-      "mutuelle": "Les consultations ne sont actuellement pas remboursées par les mutuelles."
+      "mutuelle": "Les consultations ne sont actuellement pas remboursées par les mutuelles.",
+      "colFormuleCourt": "Formule"
     },
     "rythme": {
       "titre": "À quel",

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-page="contact">
+<html lang="fr" data-v="2" data-page="contact">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/petrona.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F4F1EA">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -145,7 +145,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="question conteneur" id="question">
   <div class="question-tete">
-    <h2 data-anime="lignes">Une question <em>avant de réserver ?</em></h2>
+    <h2 data-anime="lignes">Une question avant de réserver ?</h2>
     <p data-anime>Laissez un message : Aurélie vous répond pour vous aider à choisir la formule et le lieu.</p>
     <svg class="question-fil" viewBox="0 0 220 260" aria-hidden="true" focusable="false" data-fx="trace" data-visuel><path d="M10 10 C 120 20, 200 60, 150 120 C 110 168, 40 140, 70 100 C 96 66, 170 110, 160 170 C 150 220, 100 240, 60 250" fill="none"/></svg>
   </div>
@@ -172,7 +172,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="acces" id="acces">
   <div class="conteneur acces-grille">
     <div class="acces-texte">
-      <h2 data-anime="lignes">Le <em>cabinet.</em></h2>
+      <h2 data-anime="lignes">Le cabinet.</h2>
       <p data-anime>Les consultations au cabinet ont lieu au centre Paren’tissage, à Court-Saint-Étienne.</p>
       <p class="acces-adresse" data-anime>Centre Paren’tissage, rue Ernest Cosse 2, 1490 Court-Saint-Étienne</p>
       <p data-anime><a href="https://www.google.com/maps/search/?api=1&amp;query=Rue+Ernest+Cosse+2+1490+Court-Saint-Etienne" target="_blank" rel="noopener" class="lien-fleche">Ouvrir dans Google Maps<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a></p>
@@ -186,7 +186,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div class="communes-carte" role="img" aria-label="Schéma des communes desservies à domicile, autour du cabinet de Court-Saint-Étienne" data-visuel>
         <svg viewBox="0 0 600 440" preserveAspectRatio="none" aria-hidden="true" focusable="false">
           <path class="communes-zone" d="M30 100 C 60 30, 250 20, 400 40 C 520 55, 600 50, 585 120 C 570 190, 520 230, 520 300 C 520 380, 520 430, 460 432 C 400 434, 405 380, 410 340 C 415 300, 330 270, 240 250 C 140 228, 10 190, 30 100 Z" pathLength="1"/>
-          <g class="commune" style="--i:0"><circle cx="60" cy="100" r="6"/></g><g class="commune" style="--i:1"><circle cx="280" cy="60" r="6"/></g><g class="commune" style="--i:2"><circle cx="370" cy="120" r="6"/></g><g class="commune" style="--i:3"><circle cx="250" cy="215" r="6"/></g><g class="commune" style="--i:4"><circle cx="545" cy="80" r="6"/></g><g class="commune" style="--i:5"><circle cx="470" cy="270" r="6"/></g><g class="commune commune--cabinet" style="--i:6"><circle cx="465" cy="395" r="9"/><circle class="commune-anneau" cx="465" cy="395" r="18"/></g>
+          <g class="commune" style="--i:0" data-commune="Waterloo"><circle cx="60" cy="100" r="6"/></g><g class="commune" style="--i:1" data-commune="Genval"><circle cx="280" cy="60" r="6"/></g><g class="commune" style="--i:2" data-commune="Rixensart"><circle cx="370" cy="120" r="6"/></g><g class="commune" style="--i:3" data-commune="Lasne"><circle cx="250" cy="215" r="6"/></g><g class="commune" style="--i:4" data-commune="Wavre"><circle cx="545" cy="80" r="6"/></g><g class="commune" style="--i:5" data-commune="Ottignies"><circle cx="470" cy="270" r="6"/></g><g class="commune commune--cabinet" style="--i:6" data-commune="Court-Saint-Étienne"><circle cx="465" cy="395" r="9"/><circle class="commune-anneau" cx="465" cy="395" r="18"/></g>
         </svg>
         <span class="commune-nom commune-nom--start" style="left:10.00%;top:22.73%;--i:0" data-repere aria-hidden="true">Waterloo</span><span class="commune-nom commune-nom--haut" style="left:46.67%;top:13.64%;--i:1" data-repere aria-hidden="true">Genval</span><span class="commune-nom commune-nom--bas" style="left:61.67%;top:27.27%;--i:2" data-repere aria-hidden="true">Rixensart</span><span class="commune-nom commune-nom--bas" style="left:41.67%;top:48.86%;--i:3" data-repere aria-hidden="true">Lasne</span><span class="commune-nom commune-nom--haut" style="left:90.83%;top:18.18%;--i:4" data-repere aria-hidden="true">Wavre</span><span class="commune-nom commune-nom--end" style="left:78.33%;top:61.36%;--i:5" data-repere aria-hidden="true">Ottignies</span><span class="commune-nom commune-nom--end commune-nom--cabinet" style="left:77.50%;top:89.77%;--i:6" data-repere aria-hidden="true">Court-Saint-Étienne<small>Cabinet</small></span>
       </div>

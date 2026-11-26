@@ -1,12 +1,12 @@
 {
- "id": "20261126-105139-standard",
- "date": "2026-11-26T11:06:12.364Z",
- "niveau": "standard",
+ "id": "20261126-141202-rapide",
+ "date": "2026-11-26T14:16:52.903Z",
+ "niveau": "rapide",
  "pages": "toutes",
  "etapes": "toutes",
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 10,
+ "aRegarder": 5,
  "nonLances": 1,
  "manquants": 0,
  "statut": "complet"

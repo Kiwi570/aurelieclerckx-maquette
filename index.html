@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-page="accueil">
+<html lang="fr" data-v="2" data-page="accueil">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/petrona.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F4F1EA">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -130,16 +130,16 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <h1 class="hero-titre" data-anime="gsap"><span class="hl"><span class="hl-in">Retrouver</span></span> <span class="hl"><em class="hl-in">sa place,</em></span> <span class="hl"><span class="hl-in">ensemble.</span></span></h1>
     <p class="hero-intro masque-ecran-tres-bas" data-anime="gsap">Apaiser les relations, alléger le quotidien et créer un cocon où chacun a sa place. J’accompagne couples, familles et personnes seules, au cabinet, chez vous en Brabant wallon ou en visio.</p>
     <div class="hero-actions" data-anime="gsap">
-      <a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton" data-action-principale data-survol="magnetique">Prendre rendez-vous<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a>
+      <a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton" data-action-principale data-survol="magnetique" data-grille="retour">Prendre rendez-vous<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a>
       <a href="/accompagnements" class="lien-fleche" data-libelle="Accompagnements">Les accompagnements</a>
     </div>
     <p class="hero-info" data-info-cle data-anime="gsap">Individuel 65 € · couple ou famille 80 €</p>
   </div>
-  <div class="hero-cocon" data-iris-centre data-effet="cocon">
+  <div class="hero-cocon" data-iris-centre data-effet="cocon" data-grille="manipuler">
     <div class="cocon-balance">
       <figure class="media cocon-photo" style="--cadrage:50% 34%">
   <picture>
-    <img src="/assets/images/portrait-aurelie-1200.webp" srcset="/assets/images/portrait-aurelie-480.webp 480w, /assets/images/portrait-aurelie-800.webp 800w, /assets/images/portrait-aurelie-1200.webp 1200w" sizes="(max-width: 760px) 70vw, 34vw" alt="Aurélie Clerckx, thérapeute familiale et conjugale, souriante sous un arbre" width="1200" height="1500" fetchpriority="high" loading="eager" decoding="async">
+    <img src="/assets/images/portrait-aurelie-1200.webp" srcset="/assets/images/portrait-aurelie-480.webp 480w, /assets/images/portrait-aurelie-800.webp 800w, /assets/images/portrait-aurelie-1200.webp 1200w" sizes="(max-width: 760px) 46vw, 34vw" alt="Aurélie Clerckx, thérapeute familiale et conjugale, souriante sous un arbre" width="1200" height="1500" fetchpriority="high" loading="eager" decoding="async">
   </picture>
 </figure>
       <svg class="cocon-svg cocon-cadre" viewBox="915 -12 542 650" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
@@ -156,33 +156,72 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="phrases" id="reconnaitre">
-  <div class="conteneur phrases-grille">
+  <div class="conteneur">
     <div class="phrases-tete">
       <h2 data-anime="lignes">Vous vous <em>reconnaissez ?</em></h2>
-      <p data-anime>Si l’une de ces phrases vous parle, prenons le temps de comprendre ce qui se joue dans vos relations.</p>
-      <p data-anime><a href="/accompagnements" class="lien-fleche" data-libelle="Accompagnements">Les accompagnements</a></p>
+      <p data-anime>Si l’une de ces phrases vous parle, prenons le temps de comprendre ce qui se joue dans vos relations. <span class="indice indice--toucher">Touchez la phrase qui vous parle.</span><span class="indice indice--souris">Cliquez sur la phrase qui vous parle.</span></p>
     </div>
     <ol class="phrases-liste" data-effet="noeuds" data-grille="fil">
-      <li class="phrase"><svg class="noeud" viewBox="0 0 170 56" aria-hidden="true" focusable="false" data-visuel>
+      <li class="phrase" id="phrase-p1">
+        <button type="button" class="phrase-bouton" aria-expanded="false" aria-controls="reponse-p1">
+          <svg class="noeud" viewBox="0 0 170 56" aria-hidden="true" focusable="false" data-visuel>
   <path class="noeud-boucle" d="M4 30 H52 C 66 30, 86 4, 72 4 C 56 4, 56 44, 80 44 C 104 44, 98 14, 84 18 C 72 22, 94 30, 110 30 H166" pathLength="1"/>
   <path class="noeud-droit" d="M4 30 H166" pathLength="1"/>
-</svg><blockquote><p>« J’ai l’impression de tout porter. »</p></blockquote></li><li class="phrase"><svg class="noeud" viewBox="0 0 170 56" aria-hidden="true" focusable="false" data-visuel>
+</svg>
+          <span class="phrase-texte">« J’ai l’impression de tout porter. »</span>
+          <span class="phrase-denouer" aria-hidden="true">Dénouer</span>
+        </button>
+        <div class="phrase-reponse" id="reponse-p1">
+          <p>Quand on porte tout, une thérapie individuelle aide à prendre du recul. Si toute la maison est concernée, la thérapie familiale regarde l’ensemble.</p>
+          <p class="phrase-liens"><a href="/accompagnements#individuel" class="lien-fleche" data-libelle="Accompagnements">Thérapie individuelle · 45 min · 65 €</a><a href="/accompagnements#famille" class="lien-fleche" data-libelle="Accompagnements">Thérapie familiale · 60 min · 80 €</a></p>
+        </div>
+      </li><li class="phrase" id="phrase-p2">
+        <button type="button" class="phrase-bouton" aria-expanded="false" aria-controls="reponse-p2">
+          <svg class="noeud" viewBox="0 0 170 56" aria-hidden="true" focusable="false" data-visuel>
   <path class="noeud-boucle" d="M4 30 H52 C 66 30, 86 4, 72 4 C 56 4, 56 44, 80 44 C 104 44, 98 14, 84 18 C 72 22, 94 30, 110 30 H166" pathLength="1"/>
   <path class="noeud-droit" d="M4 30 H166" pathLength="1"/>
-</svg><blockquote><p>« On se dispute tout le temps. »</p></blockquote></li><li class="phrase"><svg class="noeud" viewBox="0 0 170 56" aria-hidden="true" focusable="false" data-visuel>
+</svg>
+          <span class="phrase-texte">« On se dispute tout le temps. »</span>
+          <span class="phrase-denouer" aria-hidden="true">Dénouer</span>
+        </button>
+        <div class="phrase-reponse" id="reponse-p2">
+          <p>Des conflits qui reviennent : c’est le cœur de la thérapie de couple. Si les disputes touchent toute la famille, la thérapie familiale.</p>
+          <p class="phrase-liens"><a href="/accompagnements#couple" class="lien-fleche" data-libelle="Accompagnements">Thérapie de couple · 60 min · 80 €</a><a href="/accompagnements#famille" class="lien-fleche" data-libelle="Accompagnements">Thérapie familiale · 60 min · 80 €</a></p>
+        </div>
+      </li><li class="phrase" id="phrase-p3">
+        <button type="button" class="phrase-bouton" aria-expanded="false" aria-controls="reponse-p3">
+          <svg class="noeud" viewBox="0 0 170 56" aria-hidden="true" focusable="false" data-visuel>
   <path class="noeud-boucle" d="M4 30 H52 C 66 30, 86 4, 72 4 C 56 4, 56 44, 80 44 C 104 44, 98 14, 84 18 C 72 22, 94 30, 110 30 H166" pathLength="1"/>
   <path class="noeud-droit" d="M4 30 H166" pathLength="1"/>
-</svg><blockquote><p>« J’ai l’impression qu’on ne se comprend plus. »</p></blockquote></li><li class="phrase"><svg class="noeud" viewBox="0 0 170 56" aria-hidden="true" focusable="false" data-visuel>
+</svg>
+          <span class="phrase-texte">« J’ai l’impression qu’on ne se comprend plus. »</span>
+          <span class="phrase-denouer" aria-hidden="true">Dénouer</span>
+        </button>
+        <div class="phrase-reponse" id="reponse-p3">
+          <p>Retrouver le dialogue et mieux se comprendre : c’est l’objet de la thérapie de couple.</p>
+          <p class="phrase-liens"><a href="/accompagnements#couple" class="lien-fleche" data-libelle="Accompagnements">Thérapie de couple · 60 min · 80 €</a></p>
+        </div>
+      </li><li class="phrase" id="phrase-p4">
+        <button type="button" class="phrase-bouton" aria-expanded="false" aria-controls="reponse-p4">
+          <svg class="noeud" viewBox="0 0 170 56" aria-hidden="true" focusable="false" data-visuel>
   <path class="noeud-boucle" d="M4 30 H52 C 66 30, 86 4, 72 4 C 56 4, 56 44, 80 44 C 104 44, 98 14, 84 18 C 72 22, 94 30, 110 30 H166" pathLength="1"/>
   <path class="noeud-droit" d="M4 30 H166" pathLength="1"/>
-</svg><blockquote><p>« Je ne sais plus quelle est ma place. »</p></blockquote></li>
+</svg>
+          <span class="phrase-texte">« Je ne sais plus quelle est ma place. »</span>
+          <span class="phrase-denouer" aria-hidden="true">Dénouer</span>
+        </button>
+        <div class="phrase-reponse" id="reponse-p4">
+          <p>Retrouver sa place, c’est l’objectif de la thérapie familiale. On peut aussi commencer seul, en individuel.</p>
+          <p class="phrase-liens"><a href="/accompagnements#famille" class="lien-fleche" data-libelle="Accompagnements">Thérapie familiale · 60 min · 80 €</a><a href="/accompagnements#individuel" class="lien-fleche" data-libelle="Accompagnements">Thérapie individuelle · 45 min · 65 €</a></p>
+        </div>
+      </li>
     </ol>
   </div>
 </section>
 <section class="offre conteneur" id="accompagnements">
   <div class="tete-section">
     <p class="surtitre">Accompagnements</p>
-    <h2 data-anime="lignes">Seul, à deux ou <em>en famille.</em></h2>
+    <h2 data-anime="lignes">Seul, à deux ou en famille.</h2>
     <p data-anime>Chaque accompagnement est personnalisé et avance à votre rythme, au cabinet, à domicile ou en visio.</p>
   </div>
   <ul class="offre-cartes" data-anime="cascade">
@@ -194,10 +233,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
       <div class="carte-offre-corps">
         <p class="carte-offre-court">Seul</p>
-        <h3>Thérapie individuelle</h3>
+        <h3><a href="/accompagnements#individuel" class="carte-lien" data-libelle="Accompagnements" data-superpose>Thérapie individuelle</a></h3>
         <p>Prendre du recul, mieux se comprendre et faire évoluer ses relations.</p>
+        <p class="carte-offre-lieux">Cabinet · domicile · visio</p>
         <p class="carte-offre-meta" data-prix><span>45 min</span><strong>65 €</strong></p>
-        <p class="carte-offre-actions"><a href="/accompagnements#individuel" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a><a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton bouton--petit">Réserver<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a></p>
+        <p class="carte-offre-decouvrir" aria-hidden="true">Découvrir</p>
       </div>
     </li><li class="carte-offre" id="carte-couple">
       <figure class="media carte-offre-media" data-grok style="--cadrage:50% 55%">
@@ -207,10 +247,11 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
       <div class="carte-offre-corps">
         <p class="carte-offre-court">À deux</p>
-        <h3>Thérapie de couple</h3>
+        <h3><a href="/accompagnements#couple" class="carte-lien" data-libelle="Accompagnements" data-superpose>Thérapie de couple</a></h3>
         <p>Retrouver le dialogue, mieux se comprendre et avancer ensemble face aux difficultés.</p>
+        <p class="carte-offre-lieux">Cabinet · domicile · visio</p>
         <p class="carte-offre-meta" data-prix><span>60 min</span><strong>80 €</strong></p>
-        <p class="carte-offre-actions"><a href="/accompagnements#couple" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a><a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton bouton--petit">Réserver<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a></p>
+        <p class="carte-offre-decouvrir" aria-hidden="true">Découvrir</p>
       </div>
     </li><li class="carte-offre" id="carte-famille">
       <figure class="media carte-offre-media" data-grok style="--cadrage:50% 55%">
@@ -220,14 +261,83 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
       <div class="carte-offre-corps">
         <p class="carte-offre-court">En famille</p>
-        <h3>Thérapie familiale</h3>
+        <h3><a href="/accompagnements#famille" class="carte-lien" data-libelle="Accompagnements" data-superpose>Thérapie familiale</a></h3>
         <p>Apaiser les tensions, améliorer la communication et retrouver l’équilibre familial.</p>
+        <p class="carte-offre-lieux">Cabinet · domicile · visio</p>
         <p class="carte-offre-meta" data-prix><span>60 min</span><strong>80 €</strong></p>
-        <p class="carte-offre-actions"><a href="/accompagnements#famille" class="lien-fleche" data-libelle="Accompagnements">En savoir plus</a><a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton bouton--petit">Réserver<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a></p>
+        <p class="carte-offre-decouvrir" aria-hidden="true">Découvrir</p>
       </div>
     </li>
   </ul>
-  <p class="offre-ateliers" data-anime><a href="/accompagnements#ateliers" data-libelle="Accompagnements">Ateliers collectifs et groupes de parole : en préparation.</a></p>
+</section>
+<section class="lieux" id="lieux">
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre">Où se rencontrer</p>
+      <h2 data-anime="lignes">Là où c’est le plus simple pour vous.</h2>
+    </div>
+    <div class="lieux-grille">
+      <figure class="communes" data-effet="communes">
+      <div class="communes-carte" role="img" aria-label="Schéma des communes desservies à domicile, autour du cabinet de Court-Saint-Étienne" data-visuel>
+        <svg viewBox="0 0 600 440" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <path class="communes-zone" d="M30 100 C 60 30, 250 20, 400 40 C 520 55, 600 50, 585 120 C 570 190, 520 230, 520 300 C 520 380, 520 430, 460 432 C 400 434, 405 380, 410 340 C 415 300, 330 270, 240 250 C 140 228, 10 190, 30 100 Z" pathLength="1"/>
+          <g class="commune" style="--i:0" data-commune="Waterloo"><circle cx="60" cy="100" r="6"/></g><g class="commune" style="--i:1" data-commune="Genval"><circle cx="280" cy="60" r="6"/></g><g class="commune" style="--i:2" data-commune="Rixensart"><circle cx="370" cy="120" r="6"/></g><g class="commune" style="--i:3" data-commune="Lasne"><circle cx="250" cy="215" r="6"/></g><g class="commune" style="--i:4" data-commune="Wavre"><circle cx="545" cy="80" r="6"/></g><g class="commune" style="--i:5" data-commune="Ottignies"><circle cx="470" cy="270" r="6"/></g><g class="commune commune--cabinet" style="--i:6" data-commune="Court-Saint-Étienne"><circle cx="465" cy="395" r="9"/><circle class="commune-anneau" cx="465" cy="395" r="18"/></g>
+        </svg>
+        <span class="commune-nom commune-nom--start" style="left:10.00%;top:22.73%;--i:0" data-repere aria-hidden="true">Waterloo</span><span class="commune-nom commune-nom--haut" style="left:46.67%;top:13.64%;--i:1" data-repere aria-hidden="true">Genval</span><span class="commune-nom commune-nom--bas" style="left:61.67%;top:27.27%;--i:2" data-repere aria-hidden="true">Rixensart</span><span class="commune-nom commune-nom--bas" style="left:41.67%;top:48.86%;--i:3" data-repere aria-hidden="true">Lasne</span><span class="commune-nom commune-nom--haut" style="left:90.83%;top:18.18%;--i:4" data-repere aria-hidden="true">Wavre</span><span class="commune-nom commune-nom--end" style="left:78.33%;top:61.36%;--i:5" data-repere aria-hidden="true">Ottignies</span><span class="commune-nom commune-nom--end commune-nom--cabinet" style="left:77.50%;top:89.77%;--i:6" data-repere aria-hidden="true">Court-Saint-Étienne<small>Cabinet</small></span>
+      </div>
+      <figcaption>Schéma indicatif</figcaption>
+      <div class="communes-choix" data-communes-choix>
+        <ul aria-label="Les communes"><li><button type="button" class="commune-bouton" aria-pressed="false" data-commune="Waterloo" data-texte="Waterloo : Aurélie se déplace chez vous, sans supplément en journée en semaine, 15 € de plus après 19 h ou le week-end.">Waterloo</button></li><li><button type="button" class="commune-bouton" aria-pressed="false" data-commune="Genval" data-texte="Genval : Aurélie se déplace chez vous, sans supplément en journée en semaine, 15 € de plus après 19 h ou le week-end.">Genval</button></li><li><button type="button" class="commune-bouton" aria-pressed="false" data-commune="Rixensart" data-texte="Rixensart : Aurélie se déplace chez vous, sans supplément en journée en semaine, 15 € de plus après 19 h ou le week-end.">Rixensart</button></li><li><button type="button" class="commune-bouton" aria-pressed="false" data-commune="Lasne" data-texte="Lasne : Aurélie se déplace chez vous, sans supplément en journée en semaine, 15 € de plus après 19 h ou le week-end.">Lasne</button></li><li><button type="button" class="commune-bouton" aria-pressed="false" data-commune="Wavre" data-texte="Wavre : Aurélie se déplace chez vous, sans supplément en journée en semaine, 15 € de plus après 19 h ou le week-end.">Wavre</button></li><li><button type="button" class="commune-bouton" aria-pressed="false" data-commune="Ottignies" data-texte="Ottignies : Aurélie se déplace chez vous, sans supplément en journée en semaine, 15 € de plus après 19 h ou le week-end.">Ottignies</button></li><li><button type="button" class="commune-bouton" aria-pressed="false" data-commune="Court-Saint-Étienne" data-texte="Court-Saint-Étienne : le cabinet est ici, au centre Paren’tissage. Aurélie se déplace aussi à domicile dans la commune.">Court-Saint-Étienne</button></li></ul>
+        <p class="communes-info" aria-live="polite" data-communes-info>Choisissez une commune pour voir les conditions de déplacement.</p>
+      </div>
+    </figure>
+      <ul class="lieux-liste" data-anime="cascade">
+        <li><h3>Au cabinet</h3><p>Centre Paren’tissage, rue Ernest Cosse 2, 1490 Court-Saint-Étienne.</p><p><a href="/contact#acces" class="lien-fleche" data-libelle="Contact">Voir l’accès</a></p></li>
+        <li><h3>À domicile</h3><p>Dans l’est du Brabant wallon et les communes voisines : choisissez une commune sur la carte pour voir les conditions.</p></li>
+        <li><h3>En visio</h3><p>En dehors des créneaux habituels, sur un rendez-vous convenu par e-mail, message ou téléphone.</p><p><a href="/contact?lieu=visio#question" class="lien-fleche" data-libelle="Contact">Contact</a></p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="formule fond-mousse" id="formule">
+  <div class="conteneur">
+    <div class="tete-section">
+      <p class="surtitre">Votre séance</p>
+      <h2 data-anime="lignes">Trouver ma formule en trois gestes.</h2>
+      <p data-anime>Trois choix, et la séance qui vous correspond s’affiche avec sa durée et son prix.</p>
+    </div>
+    <form class="formule-guide" data-effet="formule" data-grille="manipuler" action="#" aria-label="Trouver ma formule en trois gestes.">
+      <svg class="formule-fil" viewBox="0 0 1000 20" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 10 H1000" pathLength="1"/></svg>
+      <div class="formule-etapes">
+        <fieldset class="formule-etape">
+  <legend><span class="formule-num" aria-hidden="true"></span>Pour qui ?</legend>
+  <div class="formule-choix"><label class="choix-pastille"><input type="radio" name="formule-q1" value="moi" checked><span>Pour moi</span></label><label class="choix-pastille"><input type="radio" name="formule-q1" value="couple"><span>Pour nous deux</span></label><label class="choix-pastille"><input type="radio" name="formule-q1" value="famille"><span>Pour la famille</span></label></div>
+</fieldset>
+        <fieldset class="formule-etape">
+  <legend><span class="formule-num" aria-hidden="true"></span>Où ?</legend>
+  <div class="formule-choix"><label class="choix-pastille"><input type="radio" name="formule-q2" value="cabinet" checked><span>Au cabinet</span></label><label class="choix-pastille"><input type="radio" name="formule-q2" value="domicile"><span>Chez moi</span></label><label class="choix-pastille"><input type="radio" name="formule-q2" value="visio"><span>En visio</span></label></div>
+</fieldset>
+        <fieldset class="formule-etape">
+  <legend><span class="formule-num" aria-hidden="true"></span>Quand ?</legend>
+  <div class="formule-choix"><label class="choix-pastille"><input type="radio" name="formule-q3" value="jour" checked><span>En journée, en semaine</span></label><label class="choix-pastille"><input type="radio" name="formule-q3" value="soir"><span>Après 19 h ou le week-end</span></label></div>
+</fieldset>
+      </div>
+      <div class="formule-resultat" aria-live="polite" data-visuel>
+        <p class="formule-resultat-titre">Votre séance</p>
+        <p class="formule-nom" data-formule-nom>Thérapie individuelle</p>
+        <p class="formule-prix" data-prix><strong data-formule-prix>65 €</strong><span data-formule-duree>45 min</span></p>
+        <p class="formule-lieu" data-formule-lieu>Au cabinet, centre Paren’tissage, à Court-Saint-Étienne.</p>
+        <p class="formule-note" data-formule-note>Les créneaux disponibles sont dans l’agenda en ligne, qui s’ouvre dans un nouvel onglet.</p>
+        <p class="formule-actions">
+          <span data-formule-reserver><a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton bouton--clair">Réserver cette séance<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a></span>
+          <a href="/contact?formule=individuel&amp;lieu=visio#question" class="bouton bouton--clair" data-libelle="Contact" data-formule-convenir hidden>Convenir d’un rendez-vous</a>
+          <a href="/contact?formule=individuel&amp;lieu=cabinet#question" class="lien-fleche" data-libelle="Contact" data-formule-question>Poser une question</a>
+        </p>
+        <p class="formule-cycle">Un cycle de 4 séances à tarif préférentiel est possible, et les séances ne sont pas remboursées par les mutuelles. <a href="/infos-pratiques" class="formule-infos" data-libelle="Infos et tarifs">Toutes les infos pratiques</a></p>
+      </div>
+      <script type="application/json" data-formule-donnees>{"formules":{"individuel":{"titre":"Thérapie individuelle","duree":"45 min","prix":"65 €"},"couple":{"titre":"Thérapie de couple","duree":"60 min","prix":"80 €"},"famille":{"titre":"Thérapie familiale","duree":"60 min","prix":"80 €"}},"lieux":{"cabinet":"Au cabinet, centre Paren’tissage, à Court-Saint-Étienne.","domicile":"Chez vous, dans l’est du Brabant wallon.","visio":"En visio, sur un rendez-vous convenu ensemble."},"notes":{"cabinet":"Les créneaux disponibles sont dans l’agenda en ligne, qui s’ouvre dans un nouvel onglet.","domicileJour":"Sans supplément en journée en semaine.","domicileSoir":"Dont 15 € de supplément après 19 h ou le week-end.","visio":"La visio se fixe en dehors des créneaux habituels : écrivez ou appelez pour convenir d’un moment."},"actions":{"reserver":"Réserver cette séance","convenir":"Convenir d’un rendez-vous"},"supplement":15}</script>
+    </form>
+  </div>
 </section>
 <section class="demarche" id="demarche">
   <div class="conteneur demarche-grille">
@@ -238,7 +348,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
     <div class="demarche-texte">
       <p class="surtitre">Comment ça se passe</p>
-      <h2 data-anime="lignes">Un espace pour <em>déposer, comprendre, avancer.</em></h2>
+      <h2 data-anime="lignes">Un espace pour déposer, comprendre, avancer.</h2>
       <p data-anime>Un espace d’écoute, de bienveillance et de confidentialité, sans jugement. On avance à votre rythme : comprendre ce qui se joue, donner du sens aux difficultés, trouver des pistes concrètes.</p>
       <div class="etapes" data-effet="couture">
         <svg class="couture" viewBox="0 0 8 400" preserveAspectRatio="none" aria-hidden="true" focusable="false" data-visuel><path d="M4 0 V400"/></svg>
@@ -248,66 +358,26 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
 </section>
-<section class="aurelie conteneur" id="aurelie">
-  <div class="aurelie-texte">
-    <p class="surtitre">Qui suis-je</p>
-    <h2 data-anime="lignes">Infirmière sociale de formation, <em>thérapeute familiale et conjugale.</em></h2>
-    <p data-anime>Après plusieurs années dans le secteur social, j’accompagne les couples, les familles et les personnes seules qui traversent des difficultés relationnelles, familiales ou une période de questionnement.</p>
-    <p data-anime>J’accorde une attention particulière aux parents dépassés par le quotidien. Quand c’est utile, j’intègre des outils d’organisation familiale pour alléger la charge mentale.</p>
-    <p class="valeurs" data-anime>Écoute · bienveillance · confidentialité · sans jugement</p>
-  </div>
-  <div class="aurelie-cote">
-    <figure class="media aurelie-media" data-grok data-anime="rideau" style="--cadrage:55% 50%">
+<section class="aurelie" id="aurelie">
+  <div class="conteneur aurelie-grille">
+    <div class="aurelie-texte">
+      <p class="surtitre">Qui suis-je</p>
+      <h2 data-anime="lignes">Infirmière sociale de formation, thérapeute familiale et conjugale.</h2>
+      <p data-anime>Après plusieurs années dans le secteur social, j’accompagne les couples, les familles et les personnes seules qui traversent des difficultés relationnelles, familiales ou une période de questionnement.</p>
+      <p data-anime>J’accorde une attention particulière aux parents dépassés par le quotidien. Quand c’est utile, j’intègre des outils d’organisation familiale pour alléger la charge mentale.</p>
+      <p class="valeurs" data-anime>Écoute · bienveillance · confidentialité · sans jugement</p>
+    </div>
+    <div class="aurelie-cote">
+      <figure class="media aurelie-media" data-grok data-anime="rideau" style="--cadrage:55% 50%">
   <picture>
     <img src="/assets/images/grok/maison-rangee-1600.webp" srcset="/assets/images/grok/maison-rangee-640.webp 640w, /assets/images/grok/maison-rangee-1200.webp 1200w, /assets/images/grok/maison-rangee-1600.webp 1600w" sizes="(max-width: 760px) 92vw, 46vw" alt="Un coin de cuisine familiale rangé : étagères ouvertes, bocaux, paniers tressés et un dessin d’enfant au mur" width="1600" height="1000" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="formations">
-      <h3>Formations</h3>
-      <ul data-anime="cascade"><li>Infirmière sociale</li><li>Master en sciences de la famille et de la sexualité</li><li>Formation en sexologie clinique</li><li>Formation en home organising</li></ul>
-    </div>
-  </div>
-</section>
-<section class="tarifs fond-mousse" id="tarifs">
-  <div class="conteneur tarifs-grille">
-    <div class="tarifs-tete">
-      <p class="surtitre">Tarifs</p>
-      <h2 data-anime="lignes">Des tarifs <em>clairs.</em></h2>
-    </div>
-    <div class="prix-duo" data-anime="cascade">
-      <p class="prix" data-prix><strong>65 €</strong><span>la séance individuelle de 45 minutes</span></p>
-      <p class="prix" data-prix><strong>80 €</strong><span>la séance de couple ou de famille, d’une heure</span></p>
-    </div>
-    <ul class="tarifs-notes" data-anime="cascade">
-      <li>À domicile : sans supplément en journée en semaine, 15 € de plus après 19 h ou le week-end.</li>
-      <li>Un cycle de 4 séances à tarif préférentiel est possible : demandez-en les modalités.</li>
-      <li>Les consultations ne sont actuellement pas remboursées par les mutuelles.</li>
-    </ul>
-    <p class="tarifs-lien" data-anime><a href="/infos-pratiques" class="bouton bouton--clair" data-libelle="Infos et tarifs">Toutes les infos pratiques</a></p>
-    <svg class="tarifs-fil" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true" focusable="false" data-fx="trace" data-visuel><path d="M-10 118 C 300 124, 600 140, 760 70 C 850 30, 910 118, 840 122 C 780 124, 800 48, 900 54 C 1000 62, 1100 120, 1210 92" fill="none"/></svg>
-  </div>
-</section>
-<section class="lieux conteneur" id="lieux">
-  <div class="tete-section">
-    <p class="surtitre">Où se rencontrer</p>
-    <h2 data-anime="lignes">Là où c’est le plus <em>simple pour vous.</em></h2>
-  </div>
-  <div class="lieux-grille">
-    <figure class="communes" data-effet="communes">
-      <div class="communes-carte" role="img" aria-label="Schéma des communes desservies à domicile, autour du cabinet de Court-Saint-Étienne" data-visuel>
-        <svg viewBox="0 0 600 440" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-          <path class="communes-zone" d="M30 100 C 60 30, 250 20, 400 40 C 520 55, 600 50, 585 120 C 570 190, 520 230, 520 300 C 520 380, 520 430, 460 432 C 400 434, 405 380, 410 340 C 415 300, 330 270, 240 250 C 140 228, 10 190, 30 100 Z" pathLength="1"/>
-          <g class="commune" style="--i:0"><circle cx="60" cy="100" r="6"/></g><g class="commune" style="--i:1"><circle cx="280" cy="60" r="6"/></g><g class="commune" style="--i:2"><circle cx="370" cy="120" r="6"/></g><g class="commune" style="--i:3"><circle cx="250" cy="215" r="6"/></g><g class="commune" style="--i:4"><circle cx="545" cy="80" r="6"/></g><g class="commune" style="--i:5"><circle cx="470" cy="270" r="6"/></g><g class="commune commune--cabinet" style="--i:6"><circle cx="465" cy="395" r="9"/><circle class="commune-anneau" cx="465" cy="395" r="18"/></g>
-        </svg>
-        <span class="commune-nom commune-nom--start" style="left:10.00%;top:22.73%;--i:0" data-repere aria-hidden="true">Waterloo</span><span class="commune-nom commune-nom--haut" style="left:46.67%;top:13.64%;--i:1" data-repere aria-hidden="true">Genval</span><span class="commune-nom commune-nom--bas" style="left:61.67%;top:27.27%;--i:2" data-repere aria-hidden="true">Rixensart</span><span class="commune-nom commune-nom--bas" style="left:41.67%;top:48.86%;--i:3" data-repere aria-hidden="true">Lasne</span><span class="commune-nom commune-nom--haut" style="left:90.83%;top:18.18%;--i:4" data-repere aria-hidden="true">Wavre</span><span class="commune-nom commune-nom--end" style="left:78.33%;top:61.36%;--i:5" data-repere aria-hidden="true">Ottignies</span><span class="commune-nom commune-nom--end commune-nom--cabinet" style="left:77.50%;top:89.77%;--i:6" data-repere aria-hidden="true">Court-Saint-Étienne<small>Cabinet</small></span>
+      <div class="formations">
+        <h3>Formations</h3>
+        <ul data-anime="cascade"><li>Infirmière sociale</li><li>Master en sciences de la famille et de la sexualité</li><li>Formation en sexologie clinique</li><li>Formation en home organising</li></ul>
       </div>
-      <figcaption>Schéma indicatif</figcaption>
-    </figure>
-    <ul class="lieux-liste" data-anime="cascade">
-      <li><h3>Au cabinet</h3><p>Centre Paren’tissage, rue Ernest Cosse 2, 1490 Court-Saint-Étienne.</p><p><a href="/contact#acces" class="lien-fleche" data-libelle="Contact">Voir l’accès</a></p></li>
-      <li><h3>À domicile</h3><p>Dans l’est du Brabant wallon : Rixensart, Genval, Lasne, Waterloo, Wavre, Ottignies, Court-Saint-Étienne et les communes voisines.</p><p><a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="lien-fleche">Réserver en ligne<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a></p></li>
-      <li><h3>En visio</h3><p>En dehors des créneaux habituels, sur un rendez-vous convenu par e-mail, message ou téléphone.</p><p><a href="/contact?lieu=visio#question" class="lien-fleche" data-libelle="Contact">Contact</a></p></li>
-    </ul>
+    </div>
   </div>
 </section>
 <section class="appel fond-mousse" id="rendez-vous">

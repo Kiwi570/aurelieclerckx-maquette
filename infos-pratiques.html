@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-page="infos-pratiques">
+<html lang="fr" data-v="2" data-page="infos-pratiques">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/petrona.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F4F1EA">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -145,18 +145,18 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
 </section>
 <section class="tableau-tarifs conteneur" id="tarifs">
-  <h2 data-anime="lignes">Les <em>tarifs.</em></h2>
+  <h2 data-anime="lignes">Les tarifs.</h2>
   <div class="tableau-cadre">
     <table>
       <caption class="visuellement-cache">Tarifs des séances</caption>
       <thead><tr><th scope="col">Formule</th><th scope="col">Durée</th><th scope="col">Tarif</th></tr></thead>
       <tbody data-anime="cascade">
-        <tr><th scope="row">Thérapie individuelle</th><td>45 min</td><td data-prix><strong>65 €</strong></td></tr>
-        <tr><th scope="row">Thérapie de couple</th><td>60 min</td><td data-prix><strong>80 €</strong></td></tr>
-        <tr><th scope="row">Thérapie familiale</th><td>60 min</td><td data-prix><strong>80 €</strong></td></tr>
-        <tr><th scope="row">À domicile, en journée en semaine</th><td>selon la formule</td><td>sans supplément</td></tr>
-        <tr><th scope="row">À domicile, après 19 h ou le week-end</th><td>selon la formule</td><td data-prix><strong>+ 15 €</strong></td></tr>
-        <tr><th scope="row">Cycle de 4 séances</th><td>selon la formule</td><td>tarif préférentiel, sur demande</td></tr>
+        <tr><th scope="row">Thérapie individuelle</th><td data-l="Durée">45 min</td><td data-prix data-l="Tarif"><strong>65 €</strong></td></tr>
+        <tr><th scope="row">Thérapie de couple</th><td data-l="Durée">60 min</td><td data-prix data-l="Tarif"><strong>80 €</strong></td></tr>
+        <tr><th scope="row">Thérapie familiale</th><td data-l="Durée">60 min</td><td data-prix data-l="Tarif"><strong>80 €</strong></td></tr>
+        <tr><th scope="row">À domicile, en journée en semaine</th><td class="td-tiret" data-l="Durée">selon la formule</td><td data-l="Tarif">sans supplément</td></tr>
+        <tr><th scope="row">À domicile, après 19 h ou le week-end</th><td class="td-tiret" data-l="Durée">selon la formule</td><td data-prix data-l="Tarif"><strong>+ 15 €</strong></td></tr>
+        <tr><th scope="row">Cycle de 4 séances</th><td class="td-tiret" data-l="Durée">selon la formule</td><td data-l="Tarif">tarif préférentiel, sur demande</td></tr>
       </tbody>
     </table>
     <p class="tableau-note">Les consultations ne sont actuellement pas remboursées par les mutuelles.</p>
@@ -165,14 +165,19 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="rythme" id="rythme">
   <div class="conteneur">
     <div class="tete-section">
-      <h2 data-anime="lignes">À quel <em>rythme ?</em></h2>
+      <h2 data-anime="lignes">À quel rythme ?</h2>
       <p data-anime>Une thérapie brève, sans nombre de séances fixé. En général, un rendez-vous toutes les deux semaines au début ; on fait régulièrement le point pour poursuivre, adapter ou espacer.</p>
     </div>
     <figure class="rythme-schema" data-effet="rythme">
-      <svg viewBox="0 0 1180 120" role="img" aria-label="Schéma : des séances rapprochées au début, un point régulier, puis des séances plus espacées" data-visuel>
+      <svg class="rythme-horizontal" viewBox="0 0 1180 120" role="img" aria-label="Schéma : des séances rapprochées au début, un point régulier, puis des séances plus espacées" data-visuel>
         <path class="rythme-fil" d="M0 60 H1180" pathLength="1"/>
         <path class="rythme-point" d="M515 18 V102" />
         <g class="rythme-noeud"><circle cx="60" cy="60" r="14"/><path d="M52 60 C 52 48, 68 48, 68 60 S 52 72, 52 60" /></g><g class="rythme-noeud"><circle cx="170" cy="60" r="14"/><path d="M162 60 C 162 48, 178 48, 178 60 S 162 72, 162 60" /></g><g class="rythme-noeud"><circle cx="280" cy="60" r="14"/><path d="M272 60 C 272 48, 288 48, 288 60 S 272 72, 272 60" /></g><g class="rythme-noeud"><circle cx="390" cy="60" r="14"/><path d="M382 60 C 382 48, 398 48, 398 60 S 382 72, 382 60" /></g><g class="rythme-noeud"><circle cx="640" cy="60" r="14"/><path d="M632 60 C 632 48, 648 48, 648 60 S 632 72, 632 60" /></g><g class="rythme-noeud"><circle cx="880" cy="60" r="14"/><path d="M872 60 C 872 48, 888 48, 888 60 S 872 72, 872 60" /></g><g class="rythme-noeud"><circle cx="1120" cy="60" r="14"/><path d="M1112 60 C 1112 48, 1128 48, 1128 60 S 1112 72, 1112 60" /></g>
+      </svg>
+      <svg class="rythme-vertical" viewBox="0 0 120 1180" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
+        <path class="rythme-fil" d="M60 0 V1180" pathLength="1"/>
+        <path class="rythme-point" d="M18 515 H102" />
+        <g class="rythme-noeud"><circle cx="60" cy="60" r="22"/><path d="M48 60 C 48 44, 72 44, 72 60 S 48 76, 48 60" /></g><g class="rythme-noeud"><circle cx="60" cy="170" r="22"/><path d="M48 170 C 48 154, 72 154, 72 170 S 48 186, 48 170" /></g><g class="rythme-noeud"><circle cx="60" cy="280" r="22"/><path d="M48 280 C 48 264, 72 264, 72 280 S 48 296, 48 280" /></g><g class="rythme-noeud"><circle cx="60" cy="390" r="22"/><path d="M48 390 C 48 374, 72 374, 72 390 S 48 406, 48 390" /></g><g class="rythme-noeud"><circle cx="60" cy="640" r="22"/><path d="M48 640 C 48 624, 72 624, 72 640 S 48 656, 48 640" /></g><g class="rythme-noeud"><circle cx="60" cy="880" r="22"/><path d="M48 880 C 48 864, 72 864, 72 880 S 48 896, 48 880" /></g><g class="rythme-noeud"><circle cx="60" cy="1120" r="22"/><path d="M48 1120 C 48 1104, 72 1104, 72 1120 S 48 1136, 48 1120" /></g>
       </svg>
       <ol class="rythme-legendes">
         <li>Toutes les deux semaines au début</li>
@@ -185,7 +190,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="questions conteneur" id="questions">
   <div class="questions-liste">
-    <h2 data-anime="lignes">Vos <em>questions.</em></h2>
+    <h2 data-anime="lignes">Vos questions.</h2>
     <details class="faq-item" id="q-premiere" data-anime><summary>Comment se passe la première rencontre ?</summary><p>On fait connaissance, et on fait le point sur ce qui vous amène et sur vos attentes. C’est aussi le moment de voir si la formule choisie vous convient.</p></details><details class="faq-item" id="q-suite" data-anime><summary>Et les séances suivantes ?</summary><p>Elles s’adaptent à votre situation et à l’évolution du travail. Des outils ou des exercices peuvent être proposés, en séance ou entre deux rendez-vous.</p></details><details class="faq-item" id="q-exercices" data-anime><summary>Est-ce que je devrai faire des exercices ?</summary><p>Les exercices sont des pistes, pas des obligations. Si une proposition ne vous convient pas, vous pouvez simplement le dire.</p></details><details class="faq-item" id="q-organisation" data-anime><summary>Vous parlez d’organisation familiale : de quoi s’agit-il ?</summary><p>Pour les questions de charge du quotidien ou de répartition des tâches, Aurélie s’appuie sur sa formation en home organising : des outils concrets pour alléger la charge mentale, quand c’est utile.</p></details><details class="faq-item" id="q-seul" data-anime><summary>Peut-on commencer seul pour une difficulté de couple ou de famille ?</summary><p>Oui. Une problématique de couple ou de famille peut d’abord être abordée en individuel, puis évoluer vers des séances de couple.</p></details><details class="faq-item" id="q-formule" data-anime><summary>Quelle formule choisir ?</summary><p>En cas de doute, appelez, écrivez sur WhatsApp ou par e-mail : on en parle simplement avant de réserver.</p></details><details class="faq-item" id="q-combien" data-anime><summary>Combien de séances faut-il prévoir ?</summary><p>Il s’agit d’une thérapie brève, sans nombre de séances fixé. Le suivi dépend de votre situation ; on fait régulièrement le point pour poursuivre, adapter ou espacer les rendez-vous.</p></details><details class="faq-item" id="q-annuler" data-anime><summary>Et si je dois annuler ?</summary><p>Prévenez au moins 24 heures à l’avance : un rendez-vous non annulé dans ce délai pourra être dû. En cas d’imprévu de dernière minute, la séance peut passer en visio si c’est possible.</p></details><details class="faq-item" id="q-mutuelle" data-anime><summary>Les séances sont-elles remboursées ?</summary><p>Les consultations ne sont actuellement pas remboursées par les mutuelles. Un cycle de 4 séances à tarif préférentiel est possible : demandez-en les modalités.</p></details>
   </div>
   <figure class="media questions-media" data-grok data-anime="rideau" style="--cadrage:50% 60%">
@@ -196,8 +201,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="lieux-courts" id="lieux">
   <div class="conteneur">
-    <h2 data-anime="lignes">Au cabinet, chez vous <em>ou en visio.</em></h2>
-    <ul class="lieux-cartes" data-anime="cascade">
+    <h2 data-anime="lignes">Au cabinet, chez vous ou en visio.</h2>
+    <ul class="lieux-cartes">
       <li><svg class="picto" viewBox="0 0 64 64" aria-hidden="true" focusable="false" data-fx="trace" data-visuel><path d="M8 30 L32 12 L56 30"/><path d="M16 26 C 10 36, 12 52, 32 56 C 52 52, 54 36, 48 26"/><path d="M32 2 V12"/></svg><h3>Au cabinet</h3><p>Centre Paren’tissage, rue Ernest Cosse 2, 1490 Court-Saint-Étienne.</p></li>
       <li><svg class="picto" viewBox="0 0 64 64" aria-hidden="true" focusable="false" data-fx="trace" data-visuel><path d="M6 30 L32 8 L58 30"/><path d="M14 24 V56 H50 V24"/><path d="M27 56 V40 H37 V56"/></svg><h3>À domicile</h3><p>Dans l’est du Brabant wallon : Rixensart, Genval, Lasne, Waterloo, Wavre, Ottignies, Court-Saint-Étienne et les communes voisines.</p></li>
       <li><svg class="picto" viewBox="0 0 64 64" aria-hidden="true" focusable="false" data-fx="trace" data-visuel><rect x="6" y="12" width="52" height="34" rx="6"/><path d="M22 56 H42"/><path d="M32 46 V56"/><circle cx="32" cy="29" r="7"/></svg><h3>En visio</h3><p>En dehors des créneaux habituels, sur un rendez-vous convenu par e-mail, message ou téléphone.</p></li>

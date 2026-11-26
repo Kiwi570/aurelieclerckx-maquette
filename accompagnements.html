@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1" data-page="accompagnements">
+<html lang="fr" data-v="2" data-page="accompagnements">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/petrona.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/albert-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#F4F1EA">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -143,81 +143,85 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
   </div>
-  <nav class="conteneur sous-nav" aria-label="Aller à un accompagnement" data-ouv-suite>
-    <ul><li><a href="#individuel">Seul</a></li><li><a href="#couple">À deux</a></li><li><a href="#famille">En famille</a></li><li><a href="#ateliers">En préparation</a></li></ul>
-  </nav>
 </section>
-<section class="acc" id="individuel">
-  <div class="conteneur acc-grille">
-    <figure class="media acc-media" data-grok data-anime="rideau" style="--cadrage:50% 55%">
+<section class="formules" id="formules" data-onglets>
+  <div class="conteneur">
+    <div class="onglets" role="tablist" aria-label="Choisir un accompagnement">
+      <a class="onglet" role="tab" id="onglet-individuel" href="#individuel" aria-controls="individuel" aria-selected="true" data-sans-transition>Seul</a><a class="onglet" role="tab" id="onglet-couple" href="#couple" aria-controls="couple" aria-selected="false" data-sans-transition>À deux</a><a class="onglet" role="tab" id="onglet-famille" href="#famille" aria-controls="famille" aria-selected="false" data-sans-transition>En famille</a>
+    </div>
+  </div>
+  <div class="acc actif" id="individuel" role="tabpanel" aria-labelledby="onglet-individuel" data-onglet-panneau>
+    <div class="conteneur acc-grille">
+      <figure class="media acc-media" data-grok data-fx="parallaxe" style="--cadrage:50% 55%">
   <picture>
     <img src="/assets/images/grok/individuel-1200.webp" srcset="/assets/images/grok/individuel-480.webp 480w, /assets/images/grok/individuel-800.webp 800w, /assets/images/grok/individuel-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 44vw" alt="Un fauteuil près d’une grande fenêtre, un plaid de laine plié sur l’accoudoir et une tasse fumante" width="1200" height="1500" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="acc-texte">
-      <p class="surtitre">Seul</p>
-      <h2 data-anime="lignes">Thérapie individuelle</h2>
-      <p class="acc-phrase" data-anime>Prendre du recul, mieux se comprendre et faire évoluer ses relations.</p>
-      <dl class="acc-meta" data-prix>
-        <div><dt>Durée</dt><dd>45 min</dd></div>
-        <div><dt>Tarif</dt><dd>65 €</dd></div>
-      </dl>
-      <h3>Pour qui ?</h3>
-      <ul class="acc-liste" data-anime="cascade"><li>Vous traversez une période difficile</li><li>Vous souhaitez mieux comprendre vos émotions</li><li>Vous voulez améliorer vos relations</li><li>Vous vous sentez dépassé par le quotidien</li></ul>
-      <p class="acc-note">Une difficulté de couple ou de famille peut aussi se travailler d’abord en individuel, puis évoluer vers des séances de couple.</p>
-      <p class="acc-actions">
-        <a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton">Réserver cette séance<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a>
-        <a href="/contact?formule=individuel#question" class="lien-fleche" data-libelle="Contact">Poser une question</a>
-      </p>
+      <div class="acc-texte">
+        <p class="surtitre">Seul</p>
+        <h2>Thérapie individuelle</h2>
+        <p class="acc-phrase">Prendre du recul, mieux se comprendre et faire évoluer ses relations.</p>
+        <dl class="acc-meta" data-prix>
+          <div><dt>Durée</dt><dd>45 min</dd></div>
+          <div><dt>Tarif</dt><dd>65 €</dd></div>
+        </dl>
+        <h3>Pour qui ?</h3>
+        <ul class="acc-liste"><li>Vous traversez une période difficile</li><li>Vous souhaitez mieux comprendre vos émotions</li><li>Vous voulez améliorer vos relations</li><li>Vous vous sentez dépassé par le quotidien</li></ul>
+        <p class="acc-note">Une difficulté de couple ou de famille peut aussi se travailler d’abord en individuel, puis évoluer vers des séances de couple.</p>
+        <p class="acc-actions">
+          <a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton">Réserver cette séance<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a>
+          <a href="/contact?formule=individuel#question" class="lien-fleche" data-libelle="Contact">Poser une question</a>
+        </p>
+      </div>
     </div>
-  </div>
-</section><section class="acc acc--inverse acc--sauge" id="couple">
-  <div class="conteneur acc-grille">
-    <figure class="media acc-media" data-grok data-fx="parallaxe" style="--cadrage:50% 55%">
+  </div><div class="acc acc--inverse" id="couple" role="tabpanel" aria-labelledby="onglet-couple" data-onglet-panneau>
+    <div class="conteneur acc-grille">
+      <figure class="media acc-media" data-grok data-fx="parallaxe" style="--cadrage:50% 55%">
   <picture>
     <img src="/assets/images/grok/couple-1200.webp" srcset="/assets/images/grok/couple-480.webp 480w, /assets/images/grok/couple-800.webp 800w, /assets/images/grok/couple-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 44vw" alt="Deux tasses côte à côte sur une table en chêne clair, deux chaises légèrement tournées l’une vers l’autre" width="1200" height="1500" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="acc-texte">
-      <p class="surtitre">À deux</p>
-      <h2 data-anime="lignes">Thérapie de couple</h2>
-      <p class="acc-phrase" data-anime>Retrouver le dialogue, mieux se comprendre et avancer ensemble face aux difficultés.</p>
-      <dl class="acc-meta" data-prix>
-        <div><dt>Durée</dt><dd>60 min</dd></div>
-        <div><dt>Tarif</dt><dd>80 €</dd></div>
-      </dl>
-      <h3>Pour qui ?</h3>
-      <ul class="acc-liste" data-anime="cascade"><li>Des conflits qui reviennent</li><li>De l’éloignement</li><li>Une communication difficile</li><li>Une période de changement</li><li>L’envie de prévenir, avant que les difficultés s’installent</li></ul>
-      <p class="acc-note">Venir avant que tout se tende, c’est aussi une bonne raison de consulter.</p>
-      <p class="acc-actions">
-        <a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton">Réserver cette séance<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a>
-        <a href="/contact?formule=couple#question" class="lien-fleche" data-libelle="Contact">Poser une question</a>
-      </p>
+      <div class="acc-texte">
+        <p class="surtitre">À deux</p>
+        <h2>Thérapie de couple</h2>
+        <p class="acc-phrase">Retrouver le dialogue, mieux se comprendre et avancer ensemble face aux difficultés.</p>
+        <dl class="acc-meta" data-prix>
+          <div><dt>Durée</dt><dd>60 min</dd></div>
+          <div><dt>Tarif</dt><dd>80 €</dd></div>
+        </dl>
+        <h3>Pour qui ?</h3>
+        <ul class="acc-liste"><li>Des conflits qui reviennent</li><li>De l’éloignement</li><li>Une communication difficile</li><li>Une période de changement</li><li>L’envie de prévenir, avant que les difficultés s’installent</li></ul>
+        <p class="acc-note">Venir avant que tout se tende, c’est aussi une bonne raison de consulter.</p>
+        <p class="acc-actions">
+          <a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton">Réserver cette séance<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a>
+          <a href="/contact?formule=couple#question" class="lien-fleche" data-libelle="Contact">Poser une question</a>
+        </p>
+      </div>
     </div>
-  </div>
-</section><section class="acc" id="famille">
-  <blockquote class="conteneur acc-citation"><p data-anime="lignes">« L’objectif n’est pas de chercher un responsable, mais de retrouver sa place. »</p></blockquote>
-  <div class="conteneur acc-grille">
-    <figure class="media acc-media" data-grok data-anime="rideau" style="--cadrage:50% 55%">
+  </div><div class="acc" id="famille" role="tabpanel" aria-labelledby="onglet-famille" data-onglet-panneau>
+    <blockquote class="conteneur acc-citation"><p data-anime="lignes">« L’objectif n’est pas de chercher un responsable, mais de retrouver sa place. »</p></blockquote>
+    <div class="conteneur acc-grille">
+      <figure class="media acc-media" data-grok data-fx="parallaxe" style="--cadrage:50% 55%">
   <picture>
     <img src="/assets/images/grok/famille-1200.webp" srcset="/assets/images/grok/famille-480.webp 480w, /assets/images/grok/famille-800.webp 800w, /assets/images/grok/famille-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 44vw" alt="Une entrée de maison bien rangée : des manteaux de trois tailles aux patères et des chaussures alignées" width="1200" height="1500" loading="lazy" decoding="async">
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
-    <div class="acc-texte">
-      <p class="surtitre">En famille</p>
-      <h2 data-anime="lignes">Thérapie familiale</h2>
-      <p class="acc-phrase" data-anime>Apaiser les tensions, améliorer la communication et retrouver l’équilibre familial.</p>
-      <dl class="acc-meta" data-prix>
-        <div><dt>Durée</dt><dd>60 min</dd></div>
-        <div><dt>Tarif</dt><dd>80 €</dd></div>
-      </dl>
-      <h3>Pour qui ?</h3>
-      <ul class="acc-liste" data-anime="cascade"><li>Des tensions fréquentes</li><li>Une communication difficile</li><li>Des parents surchargés</li><li>Un changement de vie : séparation, recomposition, adolescence, naissance, deuil</li></ul>
-      <p class="acc-note">Une approche systémique, qui regarde la famille comme un tout.</p>
-      <p class="acc-actions">
-        <a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton">Réserver cette séance<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a>
-        <a href="/contact?formule=famille#question" class="lien-fleche" data-libelle="Contact">Poser une question</a>
-      </p>
+      <div class="acc-texte">
+        <p class="surtitre">En famille</p>
+        <h2>Thérapie familiale</h2>
+        <p class="acc-phrase">Apaiser les tensions, améliorer la communication et retrouver l’équilibre familial.</p>
+        <dl class="acc-meta" data-prix>
+          <div><dt>Durée</dt><dd>60 min</dd></div>
+          <div><dt>Tarif</dt><dd>80 €</dd></div>
+        </dl>
+        <h3>Pour qui ?</h3>
+        <ul class="acc-liste"><li>Des tensions fréquentes</li><li>Une communication difficile</li><li>Des parents surchargés</li><li>Un changement de vie : séparation, recomposition, adolescence, naissance, deuil</li></ul>
+        <p class="acc-note">Une approche systémique, qui regarde la famille comme un tout.</p>
+        <p class="acc-actions">
+          <a href="https://booking.mobminder.com/centreparentissageaclerckx/" target="_blank" rel="noopener" class="bouton">Réserver cette séance<span class="visuellement-cache"> (s’ouvre dans un nouvel onglet)</span></a>
+          <a href="/contact?formule=famille#question" class="lien-fleche" data-libelle="Contact">Poser une question</a>
+        </p>
+      </div>
     </div>
   </div>
 </section>
@@ -230,9 +234,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
     <div class="ateliers-texte">
       <p class="pastille">En préparation</p>
-      <h2 data-anime="lignes">Ateliers collectifs et <em>groupes de parole.</em></h2>
-      <p data-anime>Les ateliers collectifs et les groupes de parole sont en préparation. Pour être tenu au courant, écrivez simplement à Aurélie.</p>
-      <p data-anime><a href="/contact?formule=ateliers#question" class="lien-fleche" data-libelle="Contact">Être tenu au courant</a></p>
+      <h2 data-anime="lignes">Ateliers collectifs et groupes de parole.</h2>
+      <p data-anime>Les ateliers collectifs et les groupes de parole sont en préparation. Laissez votre e-mail : vous serez prévenu à leur ouverture.</p>
+      <form class="prevenir" data-formulaire action="#" novalidate data-anime>
+        <div class="champ prevenir-champ"><label for="p-email">Votre e-mail</label><input id="p-email" name="email" type="email" autocomplete="email" required></div>
+        <button type="submit" class="bouton">Prévenez-moi</button>
+        <p class="mention-donnees">Votre e-mail sert uniquement à vous prévenir de l’ouverture des ateliers. Politique de confidentialité : à compléter.</p>
+        <p data-message-envoi role="status" tabindex="-1" hidden data-texte="Inscription simulée : rien n’a été envoyé. Sur le site final, vous serez prévenu à l’ouverture des ateliers."></p>
+      </form>
     </div>
   </div>
 </section>

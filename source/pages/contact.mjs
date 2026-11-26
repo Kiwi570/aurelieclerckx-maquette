@@ -31,7 +31,7 @@ export default (c) => {
 
 <section class="question conteneur" id="question">
   <div class="question-tete">
-    <h2 data-anime="lignes">${c.t('contact.question.titre')} <em>${c.t('contact.question.titreMot')}</em></h2>
+    <h2 data-anime="lignes">${c.t('contact.question.titre')} ${c.t('contact.question.titreMot')}</h2>
     <p data-anime>${c.t('contact.question.texte')}</p>
     <svg class="question-fil" viewBox="0 0 220 260" aria-hidden="true" focusable="false" data-fx="trace" data-visuel><path d="M10 10 C 120 20, 200 60, 150 120 C 110 168, 40 140, 70 100 C 96 66, 170 110, 160 170 C 150 220, 100 240, 60 250" fill="none"/></svg>
   </div>
@@ -55,7 +55,7 @@ export default (c) => {
 <section class="acces" id="acces">
   <div class="conteneur acces-grille">
     <div class="acces-texte">
-      <h2 data-anime="lignes">${c.t('contact.acces.titre')} <em>${c.t('contact.acces.titreMot')}</em></h2>
+      <h2 data-anime="lignes">${c.t('contact.acces.titre')} ${c.t('contact.acces.titreMot')}</h2>
       <p data-anime>${c.t('contact.acces.texte')}</p>
       <p class="acces-adresse" data-anime>${k.adresse}</p>
       <p data-anime>${ext(c, k.carte, c.t('contact.acces.carte'), { classe: 'lien-fleche' })}</p>

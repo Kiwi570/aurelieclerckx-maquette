@@ -1,6 +1,24 @@
 {
   "siteActuel": "www.aurelieclerckx-therapeute.be",
-  "pagesTypes": ["/", "/accompagnements", "/infos-pratiques", "/contact"],
-  "effets": ["cocon", "noeuds", "couture", "communes", "appel-cocon", "bandeau", "prix", "rythme", "carte-contact"],
-  "grille": { "dispenses": {} }
+  "pagesTypes": [
+    "/",
+    "/accompagnements",
+    "/infos-pratiques",
+    "/contact"
+  ],
+  "effets": [
+    "cocon",
+    "noeuds",
+    "couture",
+    "communes",
+    "formule",
+    "appel-cocon",
+    "bandeau",
+    "prix",
+    "rythme",
+    "carte-contact"
+  ],
+  "grille": {
+    "dispenses": {}
+  }
 }

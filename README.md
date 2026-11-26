@@ -8,8 +8,8 @@ Palette : lin #F4F1EA, sauge pâle #E4E9E1, sauge du logo #647A64, sauge foncé 
 
 ## Pages
 
-- `/` Accueil : ouverture (portrait dans le cocon), les quatre phrases, les trois accompagnements avec durée et prix, comment ça se passe, Aurélie, tarifs, lieux (carte des communes), appel final.
-- `/accompagnements` : individuel, couple, famille (pour qui, durée, tarif), ateliers en préparation.
+- `/` Accueil : ouverture (portrait dans le cocon, qu'on peut pousser), les quatre phrases (nœuds qu'on dénoue), les trois accompagnements, lieux (carte des communes qui répond), trouver ma formule, comment ça se passe, Aurélie, appel final.
+- `/accompagnements` : sélecteur Seul · À deux · En famille (pour qui, durée, tarif), ateliers en préparation avec « Prévenez-moi ».
 - `/infos-pratiques` : tarifs, rythme des séances, questions fréquentes, lieux.
 - `/contact` : trois façons de réserver, question avant de réserver (formulaire simulé), accès et zone à domicile, annulation.
 - `/404`.
@@ -33,7 +33,7 @@ node _audit/audit.mjs          audit standard (avant chaque livraison)
 
 À fournir avant la mise en ligne définitive :
 - Mentions légales : à compléter (nom, adresse de l’éditrice, numéro d’entreprise BCE, contact).
-- Politique de confidentialité : à compléter (RGPD : usage des données du formulaire, durée de conservation, droits).
+- Politique de confidentialité : à compléter (RGPD : usage des données du formulaire, durée de conservation, droits), avec un lien sous le formulaire de contact et sous le « Prévenez-moi » des ateliers.
 - Hébergeur : Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis (adresse vérifiée le 26 novembre 2026).
 - Numéro d’entreprise (BCE) et, s’il y a lieu, assurance responsabilité professionnelle : à compléter.
 - Crédits des illustrations générées : toutes les images marquées « Illustration générée » ont été créées avec Grok (xAI) ; garder la mention sur le site final, ou les remplacer par de vraies photos (cabinet, centre Paren’tissage, détails du lieu).
@@ -53,6 +53,7 @@ Incohérences relevées sur le site actuel :
 
 ## À la mise en ligne définitive
 
+- Brancher : le « Prévenez-moi » des ateliers sur une vraie liste d’envoi.
 - Retirer : `noindex` (balise robots dans `source/gabarits/commun.mjs` et en-tête X-Robots-Tag dans `vercel.json`), le formulaire simulé (le brancher sur un vrai envoi), la ligne « Maquette de présentation » et les mentions « à compléter » du pied de page (les remplacer par de vrais liens vers les pages légales).
 - Garder : la mention « Illustration générée » sur les images créées par IA, tant qu’elles restent.
 - Vérifier : le lien de réservation Mobminder, le numéro WhatsApp, les liens Instagram et Facebook.

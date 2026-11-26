@@ -1,0 +1,16 @@
+{
+ "id": "20261126-134016-standard-cible-partiel",
+ "date": "2026-11-26T13:42:43.934Z",
+ "niveau": "standard",
+ "pages": "/,/infos-pratiques",
+ "etapes": [
+  "fichiers",
+  "parcours"
+ ],
+ "version": "2",
+ "echecs": 1,
+ "aRegarder": 2,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}
